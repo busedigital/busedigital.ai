@@ -200,12 +200,19 @@ for f in sorted(glob.glob('*.html')):
 lines.append('</urlset>')
 open('video-sitemap.xml', 'w').write('\n'.join(lines) + '\n')
 
+# Sektör sayfaları
+import sys; sys.path.insert(0, os.path.join(ROOT, '_kaynak'))
+import sektor_sayfalari
+sektor_sayfalari.build(SITE, E, page, projects)
+import ekstra_sayfalar
+ekstra_sayfalar.build(SITE, E, page)
+
 # Normal site haritası
 dirty = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True).stdout
 pri = {'index.html': '1.0', 'hizmetlerim.html': '0.9', 'portfoy.html': '0.9', 'ai-reklam.html': '0.9', 'ai-urun-gorselleri.html': '0.9',
        'marka-animasyon.html': '0.9', 'kisiye-ozel-animasyon.html': '0.9', 'projeler/index.html': '0.8'}
 urls = []
-for f in sorted(glob.glob('*.html') + glob.glob('blog/*.html') + glob.glob('projeler/*.html')):
+for f in sorted(glob.glob('*.html') + glob.glob('blog/*.html') + glob.glob('projeler/*.html') + glob.glob('sektorler/*.html')):
     s = open(f).read()
     if f == '404.html' or re.search(r'<meta name="robots" content="[^"]*noindex', s): continue
     c = re.search(r'<link rel="canonical" href="([^"]+)"', s)
@@ -214,6 +221,6 @@ for f in sorted(glob.glob('*.html') + glob.glob('blog/*.html') + glob.glob('proj
     me = SITE + '/' + ('' if f == 'index.html' else f.replace('index.html', ''))
     if c not in (me, me[:-5] if me.endswith('.html') else me): continue
     lm = '2026-11-30' if f in dirty else (subprocess.run(['git', 'log', '-1', '--format=%cs', '--', f], capture_output=True, text=True).stdout.strip() or '2026-11-30')
-    urls.append(f'  <url><loc>{c}</loc><lastmod>{lm}</lastmod><priority>{pri.get(f, "0.7" if f.startswith(("blog/", "projeler/")) else "0.8" if not f.startswith(("kvkk", "cerez", "hizmet-kos", "sosyal-medya-talep")) else "0.4")}</priority></url>')
+    urls.append(f'  <url><loc>{c}</loc><lastmod>{lm}</lastmod><priority>{pri.get(f, "0.7" if f.startswith(("blog/", "projeler/", "sektorler/")) else "0.8" if not f.startswith(("kvkk", "cerez", "hizmet-kos", "sosyal-medya-talep")) else "0.4")}</priority></url>')
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n')
 print('sitemap', len(urls), 'url; video-sitemap güncellendi')

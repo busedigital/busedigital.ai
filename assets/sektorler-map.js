@@ -1,0 +1,1 @@
+window.BD_SECTOR_PAGES={"beauty": "/sektorler/kozmetik-reklam-videosu.html", "automotive": "/sektorler/otomotiv-reklam-filmi.html", "food": "/sektorler/gida-reklam-videosu.html", "retail": "/sektorler/e-ticaret-urun-gorseli.html"};

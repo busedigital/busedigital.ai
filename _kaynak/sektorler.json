@@ -1,0 +1,65 @@
+{
+  "_aciklama": "Sektör açılış sayfaları. 'ornekler' portföydeki çalışma kimlikleridir (index.html PORTFOLIO). 'marka' içeren örneklere otomatik olarak iş birliği notu eklenir. Gerçek olmayan müşteri veya sonuç yazmayın.",
+  "sektorler": [
+    {
+      "slug": "kozmetik-reklam-videosu",
+      "portfoy": "beauty",
+      "ad": "Kozmetik & Kişisel Bakım",
+      "h1": "Kozmetik reklam videosu ve ürün görselleri",
+      "seo_title": "Kozmetik Reklam Videosu ve Ürün Görselleri | Buse Digital AI Creative Studio",
+      "seo_desc": "Kozmetik ve kişisel bakım markaları için yapay zekâ reklam videosu, ürün fotoğrafı ve AI UGC içerikleri. Doku, renk ve ambalaj doğruluğu; ücretsiz teklif.",
+      "lead": "Ruj, parfüm, cilt bakımı ya da saç bakım ürünü: ürününüzün dokusunu, rengini ve hissini sosyal medyada durduran reklam videoları ve kampanya görselleriyle anlatıyorum.",
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "uretimler": [["Kozmetik reklam videosu", "Ürünün dokusunu ve kullanım anını öne çıkaran kısa, dikey reklam filmleri."], ["Kampanya ve ürün görselleri", "Lansman, indirim dönemi ve e-ticaret için aynı görsel dille hazırlanan setler."], ["Ürün karakterleştirme", "Ambalajı koruyarak ürünü bir karaktere dönüştüren eğlenceli konseptler."], ["AI UGC videoları", "Kullanıcı videosu samimiyetinde, yapay zekâ karakterleriyle ürün anlatımı."]],
+      "dikkat": ["Renk tonlarının ve ürün dokusunun gerçeğe uygun kalması", "Ambalaj yazılarının ve logonun okunur olması", "Ürünün vaat etmediği bir etkiyi göstermemek", "Reels, Story ve TikTok için 9:16 format"],
+      "sss": [["Kozmetik ürünlerimin rengi doğru görünür mü?", "Ürün fotoğraflarınızı referans alarak çalışırım; renk tonu, doku ve ambalaj her sahnede kontrol edilir. Renk kritik ürünlerde farklı ışıkta çekilmiş birkaç fotoğraf istenebilir."], ["Gerçek model kullanmadan kozmetik reklamı yapılabilir mi?", "Evet. Yapay zekâ ile oluşturulan karakterler ya da AI avatarlar kullanılabilir; dilerseniz yalnızca ürün odaklı sahneler de hazırlanır."], ["Reklamda ürünün etkisi abartılır mı?", "Hayır. Görseller ürünü ve atmosferi anlatır; ürünün sağlamadığı bir sonucu gösteren sahneler hazırlamam."]],
+      "ornekler": ["cerave-moisturizing-lotion", "kiko-video", "beauty-upload-4564", "new-personal-care-video", "kiko-01", "altin-dokunus-3"],
+      "marka": ["cerave-moisturizing-lotion", "kiko-video", "kiko-01"]
+    },
+    {
+      "slug": "otomotiv-reklam-filmi",
+      "portfoy": "automotive",
+      "ad": "Otomotiv",
+      "h1": "Otomotiv reklam filmi ve araç görselleri",
+      "seo_title": "Otomotiv Reklam Filmi — Yapay Zekâ ile Araç Videosu | Buse Digital AI Creative Studio",
+      "seo_desc": "Galeri, servis, aksesuar ve bakım markaları için yapay zekâ otomotiv reklam filmi ve araç görselleri. Sinematik sahneler, çekimsiz üretim, ücretsiz teklif.",
+      "lead": "Araç galerisi, oto servis, aksesuar ya da detaylı temizlik hizmeti: aracı ve hizmetinizi sinematik yol sahneleri ve yaratıcı konseptlerle anlatan reklam filmleri hazırlıyorum.",
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "uretimler": [["Sinematik araç filmleri", "Yol, şehir ve doğa sahnelerinde aracın tasarımını öne çıkaran kısa filmler."], ["Servis ve bakım reklamları", "Minyatür ekip gibi yaratıcı konseptlerle hizmetin özenini anlatan videolar."], ["Aksesuar ve ürün videoları", "Paspas, bakım ürünü gibi aksesuarların kullanımını gösteren reklamlar."], ["Galeri ve kampanya görselleri", "İlan, sosyal medya ve kampanya için araç görselleri."]],
+      "dikkat": ["Aracın formunun ve oranlarının bozulmaması", "Logo ve plaka alanlarının doğru kullanımı", "Gerçekçi ışık, yansıma ve hareket", "Dikey ve yatay format seçenekleri"],
+      "sss": [["Kendi aracımın fotoğrafından reklam filmi yapılabilir mi?", "Evet. Farklı açılardan çekilmiş net fotoğraflar, aracın formunun sahnelerde doğru kalmasını sağlar."], ["Oto servis veya yıkama işletmesi için de uygun mu?", "Evet. Hizmeti anlatan yaratıcı konseptler hazırlarım; portföydeki minyatür teknisyen ve minyatür oto yıkama çalışmaları bu yaklaşımın örnekleridir."], ["Videolar hangi formatta teslim edilir?", "Reels ve TikTok için 9:16, YouTube ve web sitesi için 16:9 formatında hazırlanabilir."]],
+      "ornekler": ["automotive-miniature-technicians", "automotive-mini-car-wash", "automotive-floor-mat-2026", "automotive-lamborghini", "auto-01", "auto-knit"],
+      "marka": ["automotive-lamborghini", "auto-01", "auto-knit"]
+    },
+    {
+      "slug": "gida-reklam-videosu",
+      "portfoy": "food",
+      "ad": "Gıda & İçecek",
+      "h1": "Gıda reklam videosu ve iştah açan ürün görselleri",
+      "seo_title": "Gıda Reklam Videosu — Yapay Zekâ ile Yiyecek ve İçecek Reklamı | Buse Digital",
+      "seo_desc": "Gıda, içecek, kafe ve restoran markaları için yapay zekâ reklam videosu ve ürün görselleri. Doku, buhar ve tazelik hissi; ücretsiz teklif.",
+      "lead": "Paketli ürün, kahve, tatlı ya da restoran menüsü: lezzeti, dokuyu ve sıcaklığı hissettiren reklam videoları ve ürün görselleri hazırlıyorum.",
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "uretimler": [["Ürün ve tarif videoları", "Hazırlıktan servise, ürünü kullanım anıyla anlatan kısa videolar."], ["İştah açan ürün görselleri", "Doku, buhar ve tazelik detaylarıyla menü ve kampanya görselleri."], ["Kafe ve restoran içerikleri", "Mekân atmosferini ve imza ürünleri öne çıkaran sosyal medya içerikleri."], ["Paket ve ambalaj sunumu", "Ambalajın okunur kaldığı, lansman ve e-ticaret görselleri."]],
+      "dikkat": ["Ürünün gerçekte olduğundan farklı gösterilmemesi", "Ambalaj ve etiket bilgilerinin korunması", "Sıcak, doğal ışık ve tazelik hissi", "Kısa sürede dikkat çeken açılış"],
+      "sss": [["Menümdeki ürünler için video hazırlanabilir mi?", "Evet. Ürün fotoğraflarınızı referans alarak kafe ve restoran ürünleri için kısa videolar ve görseller hazırlarım."], ["Paketli ürünümün ambalajı doğru görünür mü?", "Ambalaj, logo ve etiket sahnelerde kontrol edilir; okunmayan ya da bozulan yazılar teslimden önce düzeltilir."], ["Kaç saniyelik video önerirsiniz?", "Süre, kullanılacak mecraya göre belirlenir; sosyal medya için kısa ve tek mesajlı videolar genellikle daha etkilidir."]],
+      "ornekler": ["dr-oetker-kabartma-tozu", "food-coffee", "food-01", "food-02", "coca-05", "food-pistachio"],
+      "marka": ["dr-oetker-kabartma-tozu", "coca-05"]
+    },
+    {
+      "slug": "e-ticaret-urun-gorseli",
+      "portfoy": "retail",
+      "ad": "E-Ticaret & Perakende",
+      "h1": "E-ticaret ürün görseli ve ürün videoları",
+      "seo_title": "E-Ticaret Ürün Görseli — Yapay Zekâ ile Ürün Fotoğrafı | Buse Digital AI Creative Studio",
+      "seo_desc": "E-ticaret ve perakende markaları için yapay zekâ ürün fotoğrafı, lifestyle görselleri ve kısa ürün videoları. Pazaryeri ve sosyal medya formatları, ücretsiz teklif.",
+      "lead": "Pazaryeri, web sitesi ya da Instagram mağazası: telefonla çektiğiniz ürün fotoğrafını, satış sayfasında güven veren ürün görsellerine ve kısa ürün videolarına dönüştürüyorum.",
+      "teklif_hizmet": "AI Ürün Görselleri",
+      "uretimler": [["Pazaryeri ürün görselleri", "Temiz fonlu, detayları net, ürün sayfasına uygun görseller."], ["Lifestyle sahneler", "Ürünü kullanım ortamında gösteren kampanya görselleri."], ["Kısa ürün videoları", "Ürün sayfası ve sosyal medya için birkaç saniyelik ürün videoları."], ["Koleksiyon setleri", "Aynı ışık ve görsel dille hazırlanan çoklu ürün görselleri."]],
+      "dikkat": ["Ürünün renginin, boyutunun ve detaylarının doğru kalması", "Pazaryeri görsel kurallarına uygun fon ve kadraj", "Aynı koleksiyonda tutarlı ışık ve stil", "1:1, 4:5 ve 9:16 formatları"],
+      "sss": [["Telefonla çektiğim fotoğraf yeterli mi?", "Çoğu ürün için gün ışığında çekilmiş net bir fotoğraf başlangıç için yeterlidir. Ürünün farklı yüzleri görünecekse birkaç açıdan fotoğraf istenebilir."], ["Pazaryeri görsel kurallarına uygun mu?", "Hangi pazaryerinde satış yaptığınızı belirtirseniz fon, kadraj ve boyutları o platformun kurallarına göre hazırlarım."], ["Ürün görselleriyle birlikte video da alabilir miyim?", "Evet. Aynı görsel dille kısa ürün videoları da hazırlanabilir."]],
+      "ornekler": ["e-ticaret-canta-2", "altin-dokunus-3", "cezve-seti", "canta-aksesuar-video"],
+      "marka": []
+    }
+  ]
+}
