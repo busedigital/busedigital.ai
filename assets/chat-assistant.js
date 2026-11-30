@@ -116,6 +116,7 @@
     '.bdc-form input{flex:1;min-width:0;height:42px;border:1px solid #D9CCE6;border-radius:999px;padding:0 14px;font:15px Inter,Arial,sans-serif;color:#3B3346;outline:none}.bdc-form input:focus{border-color:#76618F}' +
     '.bdc-form button{width:42px;height:42px;border:0;border-radius:50%;background:#76618F;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}' +
     '.bdc-note{padding:0 14px 8px;font-size:11px;color:#8A7F95}' +
+    '.bdz{position:fixed;z-index:960;right:18px;bottom:220px;display:flex;align-items:flex-end;gap:6px;font-family:Inter,Arial,sans-serif;opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}.bdz.on{opacity:1;transform:none;pointer-events:auto}.bdz-bubble{position:relative;max-width:270px;background:#fff;border:1px solid #E3D8EE;border-radius:18px 18px 4px 18px;padding:14px 16px 12px;box-shadow:0 14px 34px rgba(64,44,90,.18);color:#3B3346;font-size:14px;line-height:1.5}.bdz-bubble strong{color:#5F4B78}.bdz-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.bdz-go{border:0;background:#76618F;color:#fff;border-radius:999px;padding:8px 14px;font:700 13px Inter,Arial,sans-serif;cursor:pointer}.bdz-no{border:1px solid #D9CCE6;background:#fff;color:#5F4B78;border-radius:999px;padding:8px 12px;font:600 13px Inter,Arial,sans-serif;cursor:pointer}.bdz-x{position:absolute;top:6px;right:8px;border:0;background:none;color:#9A8AAD;font-size:18px;line-height:1;cursor:pointer;padding:2px 4px}.bdz-img{width:92px;height:auto;flex:0 0 auto;filter:drop-shadow(0 8px 14px rgba(64,44,90,.25));transform-origin:50% 100%;animation:bdzHi 2.6s ease-in-out 1s 2}@keyframes bdzHi{0%,100%{transform:rotate(0)}20%{transform:rotate(-7deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(2deg)}}@media(prefers-reduced-motion:reduce){.bdz{transition:none}.bdz-img{animation:none}}@media(max-width:768px){.bdz{right:10px;left:10px;bottom:206px;justify-content:flex-end}.bdz-bubble{max-width:none;flex:1;font-size:13.5px}.bdz-img{width:70px}}' +
     '@media(max-width:768px){.bdc-btn{width:52px;height:52px;bottom:144px}.bdc-tip{display:none}.bdc-panel{right:0;left:0;bottom:0;width:auto;max-width:none;height:86vh;max-height:none;border-radius:20px 20px 0 0}}' +
     'body:has(.bd-standalone-mobile[open]) .bdc-btn,body:has(.site-header .menu-toggle[aria-expanded="true"]) .bdc-btn,body:has(dialog[open]) .bdc-btn{display:none}';
   function init() {
@@ -129,7 +130,7 @@
       '<p class="bdc-note">Hazır yanıtlar verir; yazdıklarınız kaydedilmez ve hiçbir yere gönderilmez.</p>' +
       '<form class="bdc-form"><input type="text" maxlength="200" placeholder="Sorunuzu yazın…" aria-label="Sorunuz"><button type="submit" aria-label="Gönder"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>';
     document.body.append(btn, tip, p);
-    var log = p.querySelector('.bdc-log'), chips = p.querySelector('.bdc-chips'), inp = p.querySelector('input'), started = false;
+    var log = p.querySelector('.bdc-log'), chips = p.querySelector('.bdc-chips'), inp = p.querySelector('input'), started = false, zensuOpen = false;
     function add(html, who) { var m = document.createElement('div'); m.className = 'bdc-m ' + who; if (who === 'me') m.textContent = html; else m.innerHTML = html; log.appendChild(m); log.scrollTop = log.scrollHeight; }
     function chip(it, label) {
       var c = document.createElement('button'); c.type = 'button'; c.className = 'bdc-chip' + (it.sector ? ' sec' : ''); c.innerHTML = label || it.q; c.onclick = function () { ask(c.textContent, it); }; chips.appendChild(c);
@@ -157,7 +158,7 @@
     }
     function open() {
       p.hidden = false; btn.style.display = 'none'; tip.remove(); btn.setAttribute('aria-expanded', 'true');
-      if (!started) { started = true; add('Merhaba! Ben Buse Digital Asistanı. 👋<br><strong>Hangi sektördesiniz?</strong> Seçin, size o sektördeki çalışmalarımı göstereyim. Hizmetler, fiyat veya teslim süresi hakkında da soru sorabilirsiniz.', 'bot'); renderSectors(); }
+      if (!started) { started = true; add((zensuOpen ? 'Harika! 😊 Aşağıdan sektörünüzü seçin.<br>' : 'Merhaba! Ben Buse Digital Asistanı. 👋<br>') + '<strong>Hangi sektördesiniz?</strong> Seçin, size o sektördeki çalışmalarımı göstereyim. Hizmetler, fiyat veya teslim süresi hakkında da soru sorabilirsiniz.', 'bot'); renderSectors(); }
       setTimeout(function () { inp.focus(); }, 50);
     }
     function close() { p.hidden = true; btn.style.display = ''; btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
@@ -166,6 +167,26 @@
     p.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var v = inp.value.trim(); if (!v) return; inp.value = ''; ask(v); });
     p.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && (window.innerWidth <= 768 || /calismalarim/.test(a.getAttribute('href') || ''))) close(); });
     setTimeout(function () { if (tip.parentNode) tip.style.display = 'none'; }, 9000);
+
+    // Zensu karşılama: yalnızca ana sayfa girişinde, oturum başına bir kez
+    (function () {
+      var home = /^\/(index\.html)?$/.test(location.pathname) && (!location.hash || location.hash === '#/' || location.hash === '#');
+      var seen = false; try { seen = sessionStorage.getItem('bdZensu') === '1'; } catch (e) {}
+      if (!home || seen) return;
+      var z = document.createElement('aside'); z.className = 'bdz'; z.setAttribute('aria-label', 'Zensu karşılama mesajı');
+      z.innerHTML = '<div class="bdz-bubble" role="status"><button type="button" class="bdz-x" aria-label="Kapat">×</button>' +
+        'Merhaba, ben <strong>Zensu</strong>! 👋 Buse Digital\u2019in maskotuyum. <strong>Hangi sektördesiniz?</strong> Size o alandaki çalışmaları göstereyim.' +
+        '<div class="bdz-actions"><button type="button" class="bdz-go">Örnekleri göster</button><button type="button" class="bdz-no">Sonra bakarım</button></div></div>' +
+        '<img class="bdz-img" src="/assets/mascots/zensu-karsilama.webp" alt="Buse Digital maskotu Zensu el sallıyor" width="180" height="240">';
+      document.body.appendChild(z);
+      function hide() { z.classList.remove('on'); try { sessionStorage.setItem('bdZensu', '1'); } catch (e) {} setTimeout(function () { z.remove(); }, 500); }
+      z.querySelector('.bdz-x').onclick = hide; z.querySelector('.bdz-no').onclick = hide;
+      z.querySelector('.bdz-go').onclick = function () { hide(); zensuOpen = true; open(); };
+      tip.style.display = 'none';
+      setTimeout(function () { z.classList.add('on'); }, 1400);
+      window.addEventListener('hashchange', function () { if (location.hash && location.hash !== '#/' && z.parentNode) hide(); });
+      setTimeout(function () { if (z.parentNode && z.classList.contains('on')) hide(); }, 25000);
+    })();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
