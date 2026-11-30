@@ -23,7 +23,7 @@
     { id: 'logo', q: 'Ürünüm ve logom doğru görünür mü?', k: ['logo', 'ambalaj', 'bozul', 'dogru gorun', 'gercekci'],
       a: 'Ürün fotoğraflarınızı referans alarak çalışırım. Ambalaj, logo, renk ve ürün detayları her sahnede kontrol edilir; hatalı detay içeren görseller teslimden önce düzeltilir ya da yeniden üretilir.' },
     { id: 'animasyon', q: 'Markama animasyon veya maskot yapıyor musunuz?', k: ['animasyon', 'maskot', 'karakter', 'cizgi', '3d', 'muse', 'cembo'],
-      a: 'Evet. Ürününüzü bir hikâyenin içine yerleştiren 3D animasyon reklamlar ve markanıza özel maskotlar hazırlıyorum. Hazır maskotlarımdan birini de satın alabilirsiniz. ' + L('/marka-animasyon.html', 'Marka Animasyonu sayfası') + ' · ' + L('/#/maskotlar', 'Maskotlar') },
+      a: 'Evet. Ürününüzü bir hikâyenin içine yerleştiren 3D animasyon reklamlar ve markanıza özel maskotlar hazırlıyorum. Hazır maskotlar 5.000 TL’den, markanıza özel maskotlar 9.000 TL’den başlar; maskotlu her kısa video +1.500 TL. ' + L('/marka-animasyon.html', 'Marka Animasyonu sayfası') + ' · ' + L('/maskotlar.html', 'Maskotlar') },
     { id: 'kisiye', q: 'Kişiye özel animasyon yapıyor musunuz?', k: ['kisiye ozel', 'dogum gunu', 'cinsiyet', 'baby shower', 'babyshower', 'evlilik', 'dugun', 'nikah', 'hediye', 'hamilelik'],
       a: 'Evet. Cinsiyet partisi, baby shower davetiyesi, evlilik teklifi, düğün ve doğum günü için fotoğraflarınızdan kişiye özel 3D animasyonlar hazırlıyorum. Detaylar: ' + L('/kisiye-ozel-animasyon.html', 'Kişiye Özel Animasyon') + '. Bilgi için ' + L('https://ig.me/m/evreninanimasyonu', '@evreninanimasyonu') + ' hesabına yazabilirsiniz.' },
     { id: 'avatar', q: 'AI avatar satın alabilir miyim?', k: ['avatar', 'dijital ikiz', 'model', 'yuz', 'ugc'],
