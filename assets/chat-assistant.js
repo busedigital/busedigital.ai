@@ -3,13 +3,13 @@
   if (window.__bdChat) return; window.__bdChat = 1;
   var LOGO = '/assets/media/marka/busedigital-logo.svg?v=20261126';
   var IG = 'https://ig.me/m/busedigitalstudio';
-  var FORM = '/index.html#/iletisim';
+  var FORM = '/#/iletisim';
   var L = function (href, t) { return '<a href="' + href + '"' + (/^https?:/.test(href) ? ' target="_blank" rel="noopener"' : '') + '>' + t + '</a>'; };
   var CTA = '<span class="bdc-cta">' + L(FORM, 'Ücretsiz Teklif Al') + L(IG, 'Instagram’dan Yaz') + '</span>';
 
   var A = [
     { id: 'hizmet', q: 'Hangi hizmetleri veriyorsunuz?', k: ['hizmet', 'neler yapiyor', 'ne yapiyor', 'neler var', 'is yapiyor', 'calisma alan'],
-      a: 'Yapay zekâ ile şu hizmetleri veriyorum:<ul><li>' + L('/ai-reklam.html', 'AI Reklam Filmi &amp; Video') + '</li><li>' + L('/ai-urun-gorselleri.html', 'AI Ürün &amp; Kampanya Görselleri') + '</li><li>' + L('/marka-animasyon.html', 'Marka Animasyonu &amp; Maskot') + '</li><li>' + L('/index.html#/ai-avatarlarim', 'AI Avatar') + '</li><li>' + L('/sosyal-medya.html', 'Sosyal Medya Yönetimi') + '</li><li>' + L('/meta-reklam.html', 'Meta Reklam Yönetimi') + '</li><li>' + L('/web-tasarimi.html', 'Web Sitesi Tasarımı') + '</li></ul>Tümünü ' + L('/hizmetlerim.html', 'Hizmetler sayfasında') + ' inceleyebilirsiniz.' },
+      a: 'Yapay zekâ ile şu hizmetleri veriyorum:<ul><li>' + L('/ai-reklam.html', 'AI Reklam Filmi &amp; Video') + '</li><li>' + L('/ai-urun-gorselleri.html', 'AI Ürün &amp; Kampanya Görselleri') + '</li><li>' + L('/marka-animasyon.html', 'Marka Animasyonu &amp; Maskot') + '</li><li>' + L('/#/ai-avatarlarim', 'AI Avatar') + '</li><li>' + L('/sosyal-medya.html', 'Sosyal Medya Yönetimi') + '</li><li>' + L('/meta-reklam.html', 'Meta Reklam Yönetimi') + '</li><li>' + L('/web-tasarimi.html', 'Web Sitesi Tasarımı') + '</li></ul>Tümünü ' + L('/hizmetlerim.html', 'Hizmetler sayfasında') + ' inceleyebilirsiniz.' },
     { id: 'fiyat', q: 'Fiyatlar ne kadar?', k: ['fiyat', 'ucret', 'kac para', 'kac tl', 'ne kadar', 'butce', 'maliyet', 'paket', 'tarife'],
       a: 'Her proje farklı olduğu için sabit bir fiyat listem yok. Fiyat; görsel ve video sayısına, videonun süresine, sahne sayısına ve kullanılacak yapay zekâ araçlarına göre belirlenir. Size özel <strong>ücretsiz teklif</strong> hazırlıyorum.' + CTA },
     { id: 'sure', q: 'Kaç günde teslim ediyorsunuz?', k: ['kac gun', 'teslim', 'sure', 'ne zaman', 'hizli', 'acil', 'zaman'],
@@ -23,13 +23,13 @@
     { id: 'logo', q: 'Ürünüm ve logom doğru görünür mü?', k: ['logo', 'ambalaj', 'bozul', 'dogru gorun', 'gercekci'],
       a: 'Ürün fotoğraflarınızı referans alarak çalışırım. Ambalaj, logo, renk ve ürün detayları her sahnede kontrol edilir; hatalı detay içeren görseller teslimden önce düzeltilir ya da yeniden üretilir.' },
     { id: 'animasyon', q: 'Markama animasyon veya maskot yapıyor musunuz?', k: ['animasyon', 'maskot', 'karakter', 'cizgi', '3d', 'muse', 'cembo'],
-      a: 'Evet. Ürününüzü bir hikâyenin içine yerleştiren 3D animasyon reklamlar ve markanıza özel maskotlar hazırlıyorum. Hazır maskotlarımdan birini de satın alabilirsiniz. ' + L('/marka-animasyon.html', 'Marka Animasyonu sayfası') + ' · ' + L('/index.html#/maskotlar', 'Maskotlar') },
+      a: 'Evet. Ürününüzü bir hikâyenin içine yerleştiren 3D animasyon reklamlar ve markanıza özel maskotlar hazırlıyorum. Hazır maskotlarımdan birini de satın alabilirsiniz. ' + L('/marka-animasyon.html', 'Marka Animasyonu sayfası') + ' · ' + L('/#/maskotlar', 'Maskotlar') },
     { id: 'kisiye', q: 'Kişiye özel animasyon yapıyor musunuz?', k: ['kisiye ozel', 'dogum gunu', 'cinsiyet', 'baby shower', 'babyshower', 'evlilik', 'dugun', 'nikah', 'hediye', 'hamilelik'],
       a: 'Evet. Cinsiyet partisi, baby shower davetiyesi, evlilik teklifi, düğün ve doğum günü için fotoğraflarınızdan kişiye özel 3D animasyonlar hazırlıyorum. Detaylar: ' + L('/kisiye-ozel-animasyon.html', 'Kişiye Özel Animasyon') + '. Bilgi için ' + L('https://ig.me/m/evreninanimasyonu', '@evreninanimasyonu') + ' hesabına yazabilirsiniz.' },
     { id: 'avatar', q: 'AI avatar satın alabilir miyim?', k: ['avatar', 'dijital ikiz', 'model', 'yuz', 'ugc'],
-      a: 'Evet. Reklam ve içeriklerinizde markanızın yüzü olacak yapay zekâ avatarlarını ' + L('/index.html#/ai-avatarlarim', 'AI Avatarlar sayfasında') + ' inceleyebilirsiniz; dijital ikiz hariç hepsi markaya özel satılabilir. Avatarlarla kameraya konuşan AI UGC videolar da hazırlayabilirim.' },
+      a: 'Evet. Reklam ve içeriklerinizde markanızın yüzü olacak yapay zekâ avatarlarını ' + L('/#/ai-avatarlarim', 'AI Avatarlar sayfasında') + ' inceleyebilirsiniz; dijital ikiz hariç hepsi markaya özel satılabilir. Avatarlarla kameraya konuşan AI UGC videolar da hazırlayabilirim.' },
     { id: 'sosyal', q: 'Sosyal medya yönetimi yapıyor musunuz?', k: ['sosyal medya', 'instagram', 'tiktok', 'youtube', 'hesap yonet', 'icerik plan', 'paylasim'],
-      a: 'Evet. Instagram, TikTok, YouTube ve diğer platformlar için içerik planı, Reels/gönderi/Story üretimi ve paylaşım sürecini yürütüyorum. Kısa ' + L('/index.html#/sosyal-medya-yonetimi', 'talep formunu') + ' doldurursanız size özel plan hazırlarım. ' + L('/sosyal-medya.html', 'Detaylar') },
+      a: 'Evet. Instagram, TikTok, YouTube ve diğer platformlar için içerik planı, Reels/gönderi/Story üretimi ve paylaşım sürecini yürütüyorum. Kısa ' + L('/#/sosyal-medya-yonetimi', 'talep formunu') + ' doldurursanız size özel plan hazırlarım. ' + L('/sosyal-medya.html', 'Detaylar') },
     { id: 'meta', q: 'Meta reklam bütçesi fiyata dahil mi?', k: ['meta', 'facebook', 'reklam butce', 'reklam ver', 'sponsorlu', 'reklam yonet'],
       a: 'Reklam bütçesinin planlanması hizmetin kapsamındadır, ancak bütçenin kendisi hizmet ücretine <strong>dahil değildir</strong>; Meta’ya ayrıca ödenir. Reklam kreatiflerini ben üretiyorum. ' + L('/meta-reklam.html', 'Meta Reklam sayfası') },
     { id: 'web', q: 'Web sitesi yapıyor musunuz?', k: ['web site', 'websitesi', 'site yap', 'domain', 'alan adi', 'hosting'],
@@ -41,7 +41,7 @@
     { id: 'haklar', q: 'Teslim edilen içerikleri ticari kullanabilir miyim?', k: ['ticari', 'kullanim hakk', 'telif', 'lisans', 'hak'],
       a: 'Teslim edilen çalışmalar, ödemenin tamamlanmasının ardından teklifte belirtilen amaçlar doğrultusunda kullanılabilir. Ayrıntılar ' + L('/hizmet-kosullari.html', 'Hizmet ve Satış Koşulları') + ' sayfasında.' },
     { id: 'referans', q: 'Daha önce kimlerle çalıştınız?', k: ['referans', 'is birligi', 'isbirligi', 'musteri', 'kimlerle', 'rahun'],
-      a: 'raHun grubunun “Kelebek” şarkısı için yapay zekâ destekli müzik klibini hazırladım. Farklı sektörlerdeki çalışmalarımı ' + L('/index.html#/calismalarim', 'Portföy') + ' sayfasında sektöre göre inceleyebilirsiniz. Portföydeki marka çalışmaları bağımsız örneklerdir, resmî iş birliği değildir.' },
+      a: 'raHun grubunun “Kelebek” şarkısı için yapay zekâ destekli müzik klibini hazırladım. Farklı sektörlerdeki çalışmalarımı ' + L('/portfoy.html#/calismalarim', 'Portföy') + ' sayfasında sektöre göre inceleyebilirsiniz. Portföydeki marka çalışmaları bağımsız örneklerdir, resmî iş birliği değildir.' },
     { id: 'akademi', q: 'Akademiye nasıl katılırım?', k: ['akademi', 'egitim', 'kurs', 'ders', 'ogren', 'mentor', 'collaby', 'matchai'],
       a: 'UGC &amp; AI Collaby Academy’ye benim aracılığımla katıldığınızda <strong>mentörünüz</strong> oluyorum. Ücret <strong>369 $</strong>, kayıt Shopier üzerinden. Bana Instagram’dan “AKADEMİ” yazmanız yeterli. Akademi bir eğitim programıdır; kazanç, gelir veya iş garantisi vermez. ' + L('/akademi.html', 'Akademi sayfası') },
     { id: 'garanti', q: 'Satış veya takipçi garantisi var mı?', k: ['garanti', 'kesin', 'satis artar', 'takipci', 'kazanc', 'para kazan'],
@@ -49,7 +49,7 @@
     { id: 'iletisim', q: 'Size nasıl ulaşırım?', k: ['iletisim', 'ulas', 'mail', 'e-posta', 'eposta', 'telefon numara', 'whatsapp', 'yaz', 'dm', 'numara'],
       a: 'Bana ' + L('mailto:info@busedigitalstudio.com', 'info@busedigitalstudio.com') + ' adresinden, ' + L(IG, 'Instagram DM') + ' üzerinden ya da ' + L(FORM, 'teklif formundan') + ' ulaşabilirsiniz; WhatsApp üzerinden hizmet vermiyorum. Genellikle 1 iş günü içinde yanıt veriyorum.' },
     { id: 'kim', q: 'Buse Digital kimdir?', k: ['kimsin', 'kim', 'hakkinda', 'buse', 'nerede', 'sehir', 'edirne'],
-      a: 'Ben Buse Vatansever; Buse Digital AI Creative Studio olarak markalara yapay zekâ ile reklam filmi, ürün görseli ve animasyon üretiyorum. Kendi Instagram hesaplarımı (@busedigitalstudio, @evreninanimasyonu) da yönetiyorum. ' + L('/index.html#/hakkimda', 'Hakkımda') },
+      a: 'Ben Buse Vatansever; Buse Digital AI Creative Studio olarak markalara yapay zekâ ile reklam filmi, ürün görseli ve animasyon üretiyorum. Kendi Instagram hesaplarımı (@busedigitalstudio, @evreninanimasyonu) da yönetiyorum. ' + L('/#/hakkimda', 'Hakkımda') },
     { id: 'selam', q: null, k: ['merhaba', 'selam', 'iyi gunler', 'hey', 'slm', 'mrb'],
       a: 'Merhaba! Size nasıl yardımcı olabilirim? Aşağıdaki sorulardan birini seçebilir ya da sorunuzu yazabilirsiniz.' },
     { id: 'tesekkur', q: null, k: ['tesekkur', 'sagol', 'sağol', 'eyvallah', 'tamam'],
@@ -73,10 +73,10 @@
   ];
   SECTORS.forEach(function (x) {
     A.push({ id: 'sec-' + x[0], sector: x[1], q: x[1], k: x[2],
-      a: '<strong>' + x[1] + '</strong> sektöründeki çalışmalarımı sizin için seçtim:<span class="bdc-cta">' + L('/index.html#/calismalarim?tab=ai&sector=' + x[0], x[1] + ' portföyünü gör →') + '</span><small class="bdc-small">Portföydeki marka çalışmaları bağımsız yapay zekâ örnekleridir, resmî iş birliği değildir.</small>Beğendiğiniz bir iş olursa detay penceresindeki “Benzer bir iş için teklif al” butonuyla bana iletebilirsiniz.' });
+      a: '<strong>' + x[1] + '</strong> sektöründeki çalışmalarımı sizin için seçtim:<span class="bdc-cta">' + L('/portfoy.html#/calismalarim?tab=ai&sector=' + x[0], x[1] + ' portföyünü gör →') + '</span><small class="bdc-small">Portföydeki marka çalışmaları bağımsız yapay zekâ örnekleridir, resmî iş birliği değildir.</small>Beğendiğiniz bir iş olursa detay penceresindeki “Benzer bir iş için teklif al” butonuyla bana iletebilirsiniz.' });
   });
   A.push({ id: 'portfoy', q: 'Portföyünüzü görmek istiyorum', k: ['portfoy', 'calismalar', 'ornekler', 'isleriniz', 'galeri'],
-    a: 'Hangi sektördesiniz? Seçin, o sektördeki çalışmalarımı göstereyim. Tümünü görmek için: ' + L('/index.html#/calismalarim', 'Portföy') });
+    a: 'Hangi sektördesiniz? Seçin, o sektördeki çalışmalarımı göstereyim. Tümünü görmek için: ' + L('/portfoy.html#/calismalarim', 'Portföy') });
   A.push({ id: 'diger', q: 'Başka bir sorum var', k: [], a: 'Tabii, aşağıdaki sorulardan birini seçebilir ya da sorunuzu yazabilirsiniz.' });
   var PRI = { portfoy: 1.5, akademi: 3, meta: 3, kisiye: 3, web: 2.5, animasyon: 2, avatar: 2, sosyal: 2, garanti: 2.5, logo: 2, odeme: 2, haklar: 2, revize: 2, format: 2, urun: 1.5, iletisim: 1.5 };
   var QUICK = ['hizmet', 'fiyat', 'sure', 'revize', 'akademi', 'iletisim'];

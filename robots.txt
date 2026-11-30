@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://busedigitalstudio.com/sitemap.xml
+Sitemap: https://busedigitalstudio.com/video-sitemap.xml
