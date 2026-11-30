@@ -1,0 +1,33 @@
+/* Video proje (izleme) sayfaları — Buse Digital lavanta paleti */
+.bd-proj-crumb{font-size:13px;color:#7A6E86;margin:0 0 22px;line-height:1.6}
+.bd-proj-crumb a{color:#76618F;text-decoration:none}.bd-proj-crumb a:hover{text-decoration:underline}
+.bd-proj-crumb span{color:#5F4B78}
+.bd-proj-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:start;margin:0 0 60px}
+.bd-proj-hero.is-vertical{grid-template-columns:minmax(280px,430px) minmax(0,1fr);justify-content:center}
+.bd-proj-player{position:relative;border-radius:22px;overflow:hidden;background:#1d1726;box-shadow:0 18px 44px rgba(64,44,90,.22)}
+.bd-proj-player video{display:block;width:100%;height:auto;max-height:82vh;background:#1d1726}
+.bd-proj-copy h1{color:#5F4B78!important;font-size:clamp(26px,3vw,36px)!important;line-height:1.2!important;margin:0 0 14px!important}
+.bd-proj-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 20px;padding:0}
+.bd-proj-facts div{background:#fff;border:1px solid #E6DDEF;border-radius:14px;padding:10px 14px}
+.bd-proj-facts dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#76618F;margin:0 0 2px}
+.bd-proj-facts dd{margin:0;color:#4A4155;font-weight:600;font-size:14.5px}
+.bd-proj-note{font-size:13px!important;line-height:1.55!important;color:#6B5F78!important;background:#F1EBF6;border-radius:12px;padding:10px 14px;margin:0 0 20px!important}
+.bd-proj-concept p{max-width:780px}
+.bd-proj-highlights{list-style:none;padding:0;margin:18px 0;display:flex;flex-wrap:wrap;gap:10px}
+.bd-proj-highlights li{background:#fff;border:1px solid #E6DDEF;border-radius:999px;padding:8px 16px;color:#5F4B78;font-size:14px;font-weight:600}
+.bd-proj-service a{color:#5F4B78;font-weight:600}
+.bd-proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.bd-proj-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #E6DDEF;border-radius:18px;overflow:hidden;text-decoration:none!important;box-shadow:0 8px 24px rgba(95,75,120,.07);transition:transform .2s ease,box-shadow .2s ease;padding-bottom:16px}
+.bd-proj-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(95,75,120,.14)}
+.bd-proj-thumb{position:relative;display:block;aspect-ratio:4/5;background:#1d1726;overflow:hidden}
+.bd-proj-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bd-proj-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.88);color:#5F4B78;display:flex;align-items:center;justify-content:center;font-size:18px;padding-left:3px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.bd-proj-card-meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#76618F;padding:8px 16px 0}
+.bd-proj-card strong{color:#5F4B78;font-size:15.5px;line-height:1.35;padding:0 16px}
+.bd-proj-card-link{color:#76618F;font-size:13.5px;font-weight:600;padding:0 16px}
+.bd-proj-index-head{max-width:820px}
+.bd-proj-index-head h1{color:#5F4B78!important}
+@media(max-width:900px){.bd-proj-hero,.bd-proj-hero.is-vertical{grid-template-columns:1fr;gap:26px}.bd-proj-hero.is-vertical .bd-proj-player{max-width:440px;width:100%;margin:0 auto}}
+@media(max-width:600px){.bd-proj-facts{grid-template-columns:1fr 1fr}.bd-proj-grid{grid-template-columns:1fr 1fr;gap:12px}.bd-proj-card strong{font-size:14px;padding:0 12px}.bd-proj-card-meta,.bd-proj-card-link{padding-left:12px;padding-right:12px}.bd-proj-play{width:44px;height:44px}}
+.bd-proj-hero.is-vertical .bd-proj-player{width:100%;max-width:min(430px,calc(82vh * 9 / 16));justify-self:center}
+.bd-proj-hero.is-vertical .bd-proj-player video{max-height:none;aspect-ratio:9/16;object-fit:cover}

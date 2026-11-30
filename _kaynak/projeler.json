@@ -1,0 +1,166 @@
+{
+  "_aciklama": "Video proje sayfalarının verisi. Yeni video eklemek için bu listeye bir kayıt ekleyip 'python3 _kaynak/build_projeler.py' çalıştırın. 'work_id' portföydeki (index.html PORTFOLIO) çalışma kimliğidir; portföydeki 'Detay' düğmesi bu sayfaya bağlanır. 'tur': konsept | kisisel-ornek | gercek-isbirligi. Gerçek olmayan müşteri, sonuç veya performans verisi yazmayın.",
+  "projeler": [
+    {
+      "slug": "cerave-nemlendirici-losyon-yapay-zeka-reklam-videosu",
+      "work_id": "cerave-moisturizing-lotion",
+      "baslik": "CeraVe Nemlendirici Losyon | Karlar Arasında Nem Molası",
+      "seo_title": "CeraVe Losyon Yapay Zekâ Reklam Videosu (Konsept) | Buse Digital AI Creative Studio",
+      "seo_desc": "Ürünü kayak merkezinde karaktere dönüştüren 13 saniyelik yapay zekâ reklam videosu. Kozmetik sektörü için bağımsız konsept çalışma; video, konsept ve süreç.",
+      "video": "assets/media/kozmetik/cerave-nemlendirici-losyon.mp4",
+      "poster": "assets/posters/cerave-nemlendirici-losyon-kapak.jpg",
+      "sektor": "Kozmetik & Kişisel Bakım",
+      "hizmet": ["AI Reklam Filmi & Video", "/ai-reklam.html"],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": true,
+      "ozet": "Kişisel bakım kategorisinde, kayak merkezinde kürk montu ve kayak gözlüğüyle hayat bulan nemlendirici losyon karakterinin yer aldığı 13 saniyelik yapay zekâ reklam videosu. Soğuk ve kuru havaya karşı nem mesajını eğlenceli bir sahneyle anlatıyor.",
+      "konsept": [
+        "Fikir, ürünün kendisini reklamın kahramanı yapmak üzerine kurulu: losyon şişesi kürk mantosu, kayak gözlüğü ve mavi botlarıyla karlı bir dağ köyünde şezlonga uzanıyor.",
+        "Soğuk ve kuru hava ile nem ihtiyacı arasındaki bağ, uzun bir anlatım yerine tek bir akılda kalıcı sahneyle kuruluyor. Ambalajın etiketi, renkleri ve formu karakterleştirme sırasında korunuyor."
+      ],
+      "one_cikanlar": ["Ürünün karaktere dönüştürülmesi", "Ambalaj, etiket ve renk doğruluğu", "Karlı dağ ve kayak merkezi atmosferi", "Dikey 9:16 sosyal medya formatı"]
+    },
+    {
+      "slug": "dr-oetker-kabartma-tozu-yapay-zeka-urun-videosu",
+      "work_id": "dr-oetker-kabartma-tozu",
+      "baslik": "Dr. Oetker Kabartma Tozu | Pudra Şekerli Ev Keki",
+      "seo_title": "Dr. Oetker Kabartma Tozu Yapay Zekâ Ürün Videosu (Konsept) | Buse Digital",
+      "seo_desc": "Hamura eklenen kabartma tozundan pudra şekerli kek dilimine uzanan yapay zekâ ürün videosu. Gıda sektörü için bağımsız konsept çalışma; video ve kreatif konsept.",
+      "video": "assets/media/gida-icecek/dr-oetker-kabartma-tozu.mp4",
+      "poster": "assets/posters/dr-oetker-kabartma-tozu-kapak.jpg",
+      "sektor": "Gıda & İçecek",
+      "hizmet": ["AI Reklam Filmi & Video", "/ai-reklam.html"],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": true,
+      "ozet": "Hamur kabartma tozu için hazırlanan yapay zekâ ürün videosu: kabartma tozunun hamura eklenmesi, kabarık kek ve dilim detayıyla sıcak bir ev mutfağı atmosferi.",
+      "konsept": [
+        "Video, ürünün kullanım anını bir ev mutfağının sıcaklığıyla anlatıyor: yumurta ve un ile hazırlanan hamura kabartma tozu ekleniyor, kek fırında kabarıyor ve pudra şekerli dilim servis ediliyor.",
+        "Kısa bir hazırlıktan servise akışı, ürün paketinin sahnelerde net ve okunur kalmasıyla birleşiyor; izleyici ürünü hem ambalajıyla hem de sonucuyla görüyor."
+      ],
+      "one_cikanlar": ["Hazırlıktan servise ürün hikâyesi", "Paket tasarımının sahnelerde doğru görünmesi", "Sıcak, ev mutfağı ışığı", "Dikey 9:16 sosyal medya formatı"]
+    },
+    {
+      "slug": "luks-otel-yapay-zeka-tanitim-filmi",
+      "work_id": "business-promo-02",
+      "baslik": "Lüks Otel Deneyimi | Otel Tanıtım Filmi",
+      "seo_title": "Otel Tanıtım Filmi — Yapay Zekâ ile Lüks Otel Videosu | Buse Digital AI Creative Studio",
+      "seo_desc": "Lobi, oda, manzaralı banyo ve gün batımında havuz terasıyla bir otel deneyimini anlatan yapay zekâ tanıtım filmi. Otel ve turizm için bağımsız portföy çalışması.",
+      "video": "assets/media/isletme-tanitimi/İşletme Tanıtımı (2).mp4",
+      "poster": "assets/posters/01e577d66c6126f478.jpg",
+      "sektor": "Otel & Turizm",
+      "hizmet": ["Oteller İçin Tanıtım Videosu", "/oteller.html"],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": false,
+      "ozet": "Bir otelin girişinden odasına, şehir manzaralı banyosundan gün batımında havuz terasına uzanan yapay zekâ tanıtım filmi.",
+      "konsept": [
+        "Film, misafirin otelde geçireceği yolculuğu sırasıyla gösteriyor: gün batımında şehir manzarası, avizeli lobi ve resepsiyon, oda, şehir manzaralı mermer banyo ve son olarak havuz terasında manzarayı izleyen bir çift.",
+        "Amaç, tek tek alanları listelemek yerine konaklama hissini aktarmak; sıcak ışık ve yavaş kamera hareketleriyle premium bir atmosfer kuruluyor."
+      ],
+      "one_cikanlar": ["Girişten terasa konaklama akışı", "Gün batımı ve sıcak ışık atmosferi", "Oda, banyo ve havuz alanları", "Dikey 9:16 sosyal medya formatı"]
+    },
+    {
+      "slug": "minyatur-teknisyenler-otomotiv-reklam-filmi",
+      "work_id": "automotive-miniature-technicians",
+      "baslik": "Dev Otomobil, Minik Teknisyenler! | Minyatür Reklam",
+      "seo_title": "Minyatür Teknisyenler — Yapay Zekâ Otomotiv Reklam Filmi | Buse Digital AI Creative Studio",
+      "seo_desc": "Dev bir otomobil üzerinde çalışan minyatür teknisyenlerle detay bakımını anlatan yapay zekâ otomotiv reklam filmi. Bağımsız portföy çalışması; video ve konsept.",
+      "video": "assets/media/otomotiv/281903518_1794840802565193.mp4",
+      "poster": "assets/posters/f151023bb8197e4316.jpg",
+      "sektor": "Otomotiv",
+      "hizmet": ["AI Reklam Filmi & Video", "/ai-reklam.html"],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": false,
+      "ozet": "Dev bir otomobil üzerinde çalışan minyatür teknisyenlerle otomotiv detay bakımını anlatan yapay zekâ destekli yaratıcı reklam filmi.",
+      "konsept": [
+        "Konsept bir ölçek oyunu üzerine kurulu: siyah bir otomobilin yanında minyatür teknisyenler merdivenlere çıkarak jantı temizliyor, gövdeyi parlatıyor ve farları kontrol ediyor.",
+        "Dikkat çekici bu görsel fikir, detay bakım hizmetinin özenini anlatıyor ve film “Kusursuzluk en küçük detayda başlar.” mesajıyla kapanıyor."
+      ],
+      "one_cikanlar": ["Minyatür ölçek konsepti", "Detay bakım hizmetinin görselleştirilmesi", "Karanlık stüdyo ve parlak yüzey ışığı", "Kapanışta marka mesajı alanı"]
+    },
+    {
+      "slug": "cilek-bebek-odasi-animasyon-reklami",
+      "work_id": "cilek-cocuk-odasi",
+      "baslik": "Çilek | Bebek Odası Animasyon Reklamı",
+      "seo_title": "Çilek Bebek Odası 3D Animasyon Reklamı (Konsept) | Buse Digital AI Creative Studio",
+      "seo_desc": "Bebek bekleyen bir çiftin mağazada hayallerindeki bebek odasını keşfettiği 3D marka animasyonu. Bağımsız konsept çalışma; video, hikâye ve kreatif yaklaşım.",
+      "video": "assets/media/animasyon/cilek-cocuk-odasi.mp4",
+      "poster": "assets/posters/cilek-cocuk-odasi-kapak.jpg",
+      "sektor": "Anne & Bebek · Mobilya",
+      "hizmet": ["Marka Maskotu & Animasyon", "/marka-animasyon.html"],
+      "teklif_hizmet": "Marka Maskotu & Animasyon",
+      "tur": "konsept",
+      "marka_notu": true,
+      "ozet": "Bebek ve çocuk odası için hazırladığım bağımsız, yapay zekâ destekli örnek reklam animasyonu. Bebek bekleyen bir çiftin mağazada hayallerindeki bebek odasını keşfettiği kısa bir hikâyeyle ürünü doğal biçimde anlatır.",
+      "konsept": [
+        "Hikâye, Muse & Cembo serisinden tanıdık bir çiftin mağazaya girmesiyle başlıyor; beşik ve bebek odası takımı karşısındaki şaşkınlık ve heyecan, ürünü reklam dili kullanmadan hikâyenin merkezine yerleştiriyor.",
+        "Animasyon, ürün yerleştirmenin seriye nasıl doğal biçimde eklenebileceğini gösteren bir örnek olarak “Sıradaki hikâyenin yıldızı sizin markanız olsun” mesajıyla kapanıyor."
+      ],
+      "one_cikanlar": ["Karakterlerle hikâyeleştirilmiş ürün yerleştirme", "Mağaza ve ürün detaylarının 3D anlatımı", "Muse & Cembo karakterleri", "Dikey 9:16 sosyal medya formatı"]
+    },
+    {
+      "slug": "kiz-mi-erkek-mi-cinsiyet-surprizi-animasyonu",
+      "work_id": "gender-reveal-story",
+      "baslik": "Kız mı, Erkek mi? | Fotoğraftan Cinsiyet Sürprizi Animasyonu",
+      "seo_title": "Kız mı, Erkek mi? Kişiye Özel Cinsiyet Sürprizi Animasyonu | Buse Digital AI Creative Studio",
+      "seo_desc": "Bir fotoğraftan oluşturulan 3D karakterlerle hazırlanan kişiye özel cinsiyet sürprizi animasyonu. Örnek film ve hazırlık süreci adım adım.",
+      "video": "assets/media/animasyon/cinsiyet-surprizi-animasyon.mp4",
+      "poster": "assets/posters/cinsiyet-surprizi-kapak.jpg",
+      "sektor": "Kişisel · Özel gün",
+      "hizmet": ["Kişiye Özel Animasyon", "/kisiye-ozel-animasyon.html"],
+      "teklif_hizmet": "Kişiye Özel Animasyon",
+      "tur": "kisisel-ornek",
+      "marka_notu": false,
+      "ozet": "Gönderilen fotoğraftan animasyon karakterleri oluşturulup kişiye özel senaryoyla kurgulanan cinsiyet sürprizi filmi. Videoda hazırlık süreci de adım adım yer alıyor.",
+      "konsept": [
+        "Video önce süreci gösteriyor: çiftin fotoğrafı 3D animasyon karakterlerine dönüştürülüyor. Ardından balonlar, bebek patikleri ve soru işaretli bir hediye kutusuyla sürpriz anı kuruluyor.",
+        "Kutu açıldığında “Sürpriz! Erkek bebek geliyor!” mesajı ve sarılma sahnesiyle film duygusal bir finale bağlanıyor. Partide perdeye yansıtılabilecek şekilde kurgulanıyor."
+      ],
+      "one_cikanlar": ["Fotoğraftan 3D karakter", "Kişiye özel senaryo", "Sürpriz anı ve duygusal final", "Hazırlık sürecinin adım adım gösterimi"]
+    },
+    {
+      "slug": "baby-shower-davetiye-animasyonu",
+      "work_id": "baby-shower-invite",
+      "baslik": "Partime Siz de Davetlisiniz! | Baby Shower Davetiye Videosu",
+      "seo_title": "Baby Shower Davetiye Videosu — Kişiye Özel Animasyon | Buse Digital AI Creative Studio",
+      "seo_desc": "Bebeğin animasyon karakterinin misafirleri kendisi davet ettiği 45 saniyelik baby shower davetiye videosu. Tarih, saat ve mekân size göre uyarlanır.",
+      "video": "assets/media/animasyon/babyshower-davetiye.mp4",
+      "poster": "assets/posters/babyshower-davetiye-kapak.jpg",
+      "sektor": "Kişisel · Özel gün",
+      "hizmet": ["Kişiye Özel Animasyon", "/kisiye-ozel-animasyon.html"],
+      "teklif_hizmet": "Kişiye Özel Animasyon",
+      "tur": "kisisel-ornek",
+      "marka_notu": false,
+      "ozet": "Bebeğin animasyon karakterinin misafirleri kendisi davet ettiği, tarih, saat ve mekân bilgisini içeren 45 saniyelik kişiye özel baby shower davetiyesi.",
+      "konsept": [
+        "Lila tonlarında süslenmiş bir odada bebek karakteri emekliyor, gülüyor ve hediye kutularıyla oynuyor; sonunda davetiye kartını misafirlere kendisi gösteriyor.",
+        "Bu örnek davetiyede bebeğin adı, parti tarihi, saati ve adresi size göre değiştirilir; Instagram ve mesajlaşma uygulamalarında paylaşılabilir."
+      ],
+      "one_cikanlar": ["Bebeğe özel animasyon karakteri", "Tarih, saat ve mekân bilgisi", "Lila tonlarında parti atmosferi", "Paylaşıma uygun dikey format"]
+    },
+    {
+      "slug": "rahun-kelebek-yapay-zeka-muzik-klibi",
+      "work_id": "collaboration-rahun",
+      "baslik": "raHun – Kelebek | Yapay Zekâ Destekli Müzik Klibi",
+      "seo_title": "raHun – Kelebek Yapay Zekâ Müzik Klibi | Buse Digital AI Creative Studio",
+      "seo_desc": "raHun grubunun “Kelebek” şarkısı için yapay zekâ destekli müzik klibi. Gerçek bir yaratıcı iş birliği; klipten kesit, kreatif yaklaşım ve tam klip bağlantısı.",
+      "video": "assets/media/gercek-isbirlikleri/collaboration-rahun.mp4",
+      "poster": "assets/posters/f5dfd7d339d8c2aec7.jpg",
+      "sektor": "Müzik & Sanat",
+      "hizmet": ["AI Reklam Filmi & Video", "/ai-reklam.html"],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "gercek-isbirligi",
+      "marka_notu": false,
+      "dis_baglanti": ["Klibin tamamını YouTube’da izle ↗", "https://youtu.be/Dx8DjWQzU_w"],
+      "ozet": "raHun grubuyla “Kelebek” şarkısı için yapay zekâ destekli bir müzik klibi hazırlamak üzere bir araya geldik. Şarkının duygusunu ve anlatmak istediği hikâyeyi, birlikte geliştirdiğimiz yaratıcı fikirlerle görsel bir dünyaya dönüştürdük. Bu proje, gerçek bir yaratıcı iş birliği kapsamında üretildi.",
+      "konsept": [
+        "Klip siyah-beyaz bir görsel dünyada ilerliyor: yapboz parçalarına ayrılan portreler, şarkının sözleriyle eşleşen ekran yazıları ve kelebek imgesi şarkının duygusunu görselleştiriyor.",
+        "Bu sayfadaki video klipten bir kesittir; klibin tamamı YouTube’da yayında."
+      ],
+      "one_cikanlar": ["Gerçek yaratıcı iş birliği", "Siyah-beyaz sinematik görsel dil", "Sözlerle eşleşen ekran yazıları", "Kelebek imgesiyle görsel anlatım"]
+    }
+  ]
+}
