@@ -13,7 +13,7 @@
     { id: 'fiyat', q: 'Fiyatlar ne kadar?', k: ['fiyat', 'ucret', 'kac para', 'kac tl', 'ne kadar', 'butce', 'maliyet', 'paket', 'tarife'],
       a: 'Her proje farklı olduğu için sabit bir fiyat listem yok. Fiyat; görsel ve video sayısına, videonun süresine, sahne sayısına ve kullanılacak yapay zekâ araçlarına göre belirlenir. Size özel <strong>ücretsiz teklif</strong> hazırlıyorum.' + CTA },
     { id: 'sure', q: 'Kaç günde teslim ediyorsunuz?', k: ['kac gun', 'teslim', 'sure', 'ne zaman', 'hizli', 'acil', 'zaman'],
-      a: 'Reklam filmi, görsel ve animasyonlarda teslim süresi kapsama göre ortalama <strong>2–7 gündür</strong>. Web sitelerinde süre talebe göre değişir ve <strong>en az 5 gün</strong> sürer. Acil teslim talepleri ayrıca değerlendirilir, ücreti değişkenlik gösterir.' },
+      a: 'Reklam filmi, görsel ve animasyonlarda teslim süresi kapsama göre ortalama <strong>2–7 gündür</strong>. Kişiye özel animasyonlar ise fotoğraflar ve hikâye netleştikten sonra <strong>24–48 saatte</strong> teslim edilir. Web sitelerinde süre talebe göre değişir ve <strong>en az 5 gün</strong> sürer. Acil teslim talepleri ayrıca değerlendirilir, ücreti değişkenlik gösterir.' },
     { id: 'revize', q: 'Revize hakkı var mı?', k: ['revize', 'revizyon', 'duzeltme', 'degisiklik'],
       a: 'Evet, her projeye <strong>1 revize hakkı</strong> dahildir. Ek revize talepleri ayrıca fiyatlandırılır ve ücreti talebin kapsamına göre değişkenlik gösterir.' },
     { id: 'reklam', q: 'AI reklam filmi nasıl hazırlanıyor?', k: ['reklam film', 'video', 'reels', 'tanitim film', 'ruffles'],
