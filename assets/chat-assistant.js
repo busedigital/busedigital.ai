@@ -183,9 +183,12 @@
       z.querySelector('.bdz-x').onclick = hide; z.querySelector('.bdz-no').onclick = hide;
       z.querySelector('.bdz-go').onclick = function () { hide(); zensuOpen = true; open(); };
       tip.style.display = 'none';
-      setTimeout(function () { z.classList.add('on'); }, 1400);
+      // İlk ekranı kalabalıklaştırmasın: çerez uyarısı kapanınca ve ziyaretçi biraz kaydırınca (ya da 10 sn sonra) görünür
+      var t0 = Date.now(), shown = false;
+      function ready() { return !document.querySelector('.analytics-consent-banner') && (window.scrollY > 500 || Date.now() - t0 > 10000); }
+      function show() { if (shown || !z.parentNode) return; shown = true; z.classList.add('on'); setTimeout(function () { if (z.parentNode && z.classList.contains('on')) hide(); }, 25000); }
+      var iv = setInterval(function () { if (!z.parentNode) { clearInterval(iv); return; } if (ready()) { clearInterval(iv); show(); } }, 700);
       window.addEventListener('hashchange', function () { if (location.hash && location.hash !== '#/' && z.parentNode) hide(); });
-      setTimeout(function () { if (z.parentNode && z.classList.contains('on')) hide(); }, 25000);
     })();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
