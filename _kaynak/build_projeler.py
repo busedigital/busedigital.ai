@@ -12,6 +12,7 @@ Kullanım (depo kök dizininde):  python3 _kaynak/build_projeler.py
 
 Yeni video eklemek: _kaynak/projeler.json dosyasına bir kayıt ekleyin ve bu betiği çalıştırın.
 """
+import datetime
 import glob, html, json, os, re, subprocess
 from urllib.parse import quote
 
@@ -220,7 +221,7 @@ for f in sorted(glob.glob('*.html') + glob.glob('blog/*.html') + glob.glob('proj
     c = c.group(1)
     me = SITE + '/' + ('' if f == 'index.html' else f.replace('index.html', ''))
     if c not in (me, me[:-5] if me.endswith('.html') else me): continue
-    lm = '2026-11-30' if f in dirty else (subprocess.run(['git', 'log', '-1', '--format=%cs', '--', f], capture_output=True, text=True).stdout.strip() or '2026-11-30')
+    lm = datetime.date.today().isoformat() if f in dirty else (subprocess.run(['git', 'log', '-1', '--format=%cs', '--', f], capture_output=True, text=True).stdout.strip() or '2026-11-30')
     urls.append(f'  <url><loc>{c}</loc><lastmod>{lm}</lastmod><priority>{pri.get(f, "0.7" if f.startswith(("blog/", "projeler/", "sektorler/")) else "0.8" if not f.startswith(("kvkk", "cerez", "hizmet-kos", "sosyal-medya-talep")) else "0.4")}</priority></url>')
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n')
 print('sitemap', len(urls), 'url; video-sitemap güncellendi')
