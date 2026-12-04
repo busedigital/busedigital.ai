@@ -97,3 +97,8 @@
 .pk-info div{background:#fff;border:1px solid var(--pk-cizgi);border-radius:14px;padding:10px 14px}
 .pk-info dt{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pk-mor);font-weight:600}
 .pk-info dd{margin:4px 0 0;font-size:15px;color:var(--pk-lac);font-weight:600}.pk-info dd a{color:var(--pk-koyu)}
+.pk-tile-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.pk .pk-soon-badge{flex:none;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--pk-mor);border-radius:999px;padding:4px 10px;line-height:1.2}
+.pk-tile-soon{background:var(--pk-kirik)}.pk-tile-soon strong{color:#4A4155}
+.pk .pk-tile .pk-tile-top{font-size:inherit;color:inherit}
+.pk-chip span{white-space:nowrap}

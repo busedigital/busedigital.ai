@@ -10,7 +10,7 @@ import json, os, re, html, urllib.parse
 
 DATA = '_kaynak/promptlar.json'
 TXT = '_kaynak/promptlar/'
-CSS_V = '20261204c'
+CSS_V = '20261204d'
 EDITOR = 'Buse Vatansever'
 PID = 'https://busedigitalstudio.com/hakkimda.html#buse-vatansever'
 
@@ -53,9 +53,11 @@ def build(SITE, E, page):
     chips = (f'<button type="button" class="pk-chip" data-cat="tumu" aria-pressed="true">Tümü <span>{len(prompts)}</span></button>' +
              ''.join(f'<button type="button" class="pk-chip" data-cat="{c["id"]}" aria-pressed="false">{E(c["ad"])} '
                      f'<span>{count[c["id"]] if count[c["id"]] else "Yakında"}</span></button>' for c in cats))
-    tiles = ''.join(f'<li><button type="button" class="pk-tile" data-cat="{c["id"]}"><strong>{E(c["ad"])}</strong>'
-                    f'<span>{E(c["aciklama"])}</span><em class="{"" if count[c["id"]] else "pk-soon"}">'
-                    f'{str(count[c["id"]]) + " prompt" if count[c["id"]] else "Yakında"}</em></button></li>' for c in cats)
+    tiles = ''.join(f'<li><button type="button" class="pk-tile{"" if count[c["id"]] else " pk-tile-soon"}" data-cat="{c["id"]}">'
+                    f'<span class="pk-tile-top"><strong>{E(c["ad"])}</strong>'
+                    f'{"" if count[c["id"]] else "<b class=pk-soon-badge>Yakında</b>"}</span>'
+                    f'<span>{E(c["aciklama"])}</span>'
+                    f'{"<em>" + str(count[c["id"]]) + " prompt</em>" if count[c["id"]] else ""}</button></li>' for c in cats)
     cards = ''.join(card(p) for p in sorted(prompts, key=lambda x: x.get('tarih', ''), reverse=True))
     packs = ''
     for k in d.get('paketler', []):
