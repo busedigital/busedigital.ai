@@ -207,6 +207,8 @@ import sektor_sayfalari
 sektor_sayfalari.build(SITE, E, page, projects)
 import ekstra_sayfalar
 ekstra_sayfalar.build(SITE, E, page)
+import promptlar_sayfalari
+promptlar_sayfalari.build(SITE, E, page)
 
 # Normal site haritası
 dirty = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True).stdout

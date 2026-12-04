@@ -1,0 +1,113 @@
+{
+  "kategoriler": [
+    {
+      "id": "anne-bebek",
+      "ad": "Anne & Bebek",
+      "aciklama": "Bebek bakımı, uyku, beslenme ve annenin günlük yaşamı için promptlar."
+    },
+    {
+      "id": "gunluk-yasam",
+      "ad": "Günlük Yaşam",
+      "aciklama": "Ev düzeni, planlama ve günlük işler için pratik promptlar."
+    },
+    {
+      "id": "kisisel-gelisim",
+      "ad": "Kişisel Gelişim",
+      "aciklama": "Alışkanlık, hedef ve öz farkındalık çalışmaları için promptlar."
+    },
+    {
+      "id": "is-kariyer",
+      "ad": "İş & Kariyer",
+      "aciklama": "Özgeçmiş, mülakat ve iş yazışmaları için promptlar."
+    },
+    {
+      "id": "sosyal-medya",
+      "ad": "Sosyal Medya & İçerik Üretimi",
+      "aciklama": "İçerik fikri, metin ve paylaşım planı için promptlar."
+    },
+    {
+      "id": "dijital-pazarlama",
+      "ad": "Dijital Pazarlama",
+      "aciklama": "Kampanya, reklam metni ve hedef kitle çalışmaları için promptlar."
+    },
+    {
+      "id": "gorsel-video",
+      "ad": "Görsel & Video Üretimi",
+      "aciklama": "Yapay zekâ ile görsel ve video üretimi için promptlar."
+    },
+    {
+      "id": "egitim",
+      "ad": "Eğitim & Öğrenme",
+      "aciklama": "Ders çalışma, konu anlatımı ve öğrenme planı için promptlar."
+    },
+    {
+      "id": "astroloji",
+      "ad": "Astroloji",
+      "aciklama": "Astroloji çalışmaları ve harita notları için promptlar."
+    },
+    {
+      "id": "isletmeler",
+      "ad": "İşletmeler İçin Yapay Zekâ",
+      "aciklama": "Küçük işletmelerin günlük işlerini kolaylaştıran promptlar."
+    }
+  ],
+  "promptlar": [
+    {
+      "slug": "bebek-uyku-promptu",
+      "baslik": "Bebeğinize Özel Yapay Zekâ Uyku Planlayıcısı",
+      "altbaslik": "Bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun.",
+      "kategori": "anne-bebek",
+      "erisim": "ucretsiz",
+      "etiketler": [
+        "Ücretsiz",
+        "Kişiselleştirilebilir",
+        "Tekrar Kullanılabilir"
+      ],
+      "kisisellestirilebilir": true,
+      "araclar": [
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "Copilot"
+      ],
+      "kart_aciklama": "Bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun.",
+      "ne_ise_yarar": "Bu prompt, bebeğinizin yaşını ve günlük rutinini yapay zekâya düzenli bir biçimde anlatmanızı sağlar. Yapay zekâ bu bilgilere göre size özel bir günlük uyku planı taslağı hazırlar. Bebeğinizin ihtiyaçları değiştikçe aynı promptu yeniden kullanarak planı güncelleyebilirsiniz.",
+      "kimler": [
+        "Bebeğinin günlük uyku düzenini planlamak isteyen anne ve babalar",
+        "Rutin oluşturmaya yeni başlayan aileler",
+        "Bebeğin bakımını paylaşan büyükanne, büyükbaba ve bakıcılar"
+      ],
+      "nasil": [
+        "“Promptu Kopyala” butonuna basın.",
+        "ChatGPT ya da kullandığınız yapay zekâ aracını açıp promptu yapıştırın.",
+        "Promptta sizin doldurmanız gereken boş alanlara bebeğinizin bilgilerini yazın.",
+        "Gönderin; oluşan planı rutininize göre birlikte düzenleyin. Bebeğiniz büyüdükçe aynı promptu yeniden kullanabilirsiniz."
+      ],
+      "uyari": "Bu prompt, bebeklerin günlük uyku düzeninin planlanmasına yardımcı olmak amacıyla hazırlanmıştır. Tıbbi tavsiye, teşhis veya tedavi niteliği taşımaz. Çocuk doktorunun veya ilgili sağlık uzmanının değerlendirmesinin yerini tutmaz.",
+      "seo_baslik": "Bebek Uyku Düzeni Promptu: Yapay Zekâ Uyku Planlayıcısı | Buse Digital",
+      "seo_aciklama": "Ücretsiz ChatGPT promptu ile bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun. Kopyalayın, doldurun, kullanın.",
+      "anahtar_kelimeler": [
+        "bebek uyku düzeni promptu",
+        "yapay zekâ uyku planlayıcısı",
+        "anne bebek ChatGPT promptları",
+        "ücretsiz ChatGPT promptları",
+        "Türkçe yapay zekâ promptları"
+      ],
+      "tarih": "2026-12-04",
+      "metin_dosyasi": "bebek-uyku-promptu.txt"
+    }
+  ],
+  "paketler": [
+    {
+      "id": "yapay-zekayla-annelik",
+      "ad": "Yapay Zekâyla Annelik",
+      "altbaslik": "50 Kişiselleştirilebilir Anne & Bebek Promptu",
+      "aciklama": "Bebek uykusundan ek gıdaya, gelişim aktivitelerinden annenin günlük yaşamına kadar birçok konuda kişiselleştirilmiş yapay zekâ desteği alabileceğiniz kapsamlı bir dijital koleksiyon.",
+      "kategori": "anne-bebek",
+      "adet": 50,
+      "durum": "yakinda",
+      "fiyat": null,
+      "satin_al_url": null
+    }
+  ]
+}
