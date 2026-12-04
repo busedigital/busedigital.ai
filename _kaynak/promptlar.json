@@ -66,26 +66,26 @@
       "kisisellestirilebilir": true,
       "araclar": [
         "ChatGPT",
-        "Gemini",
         "Claude",
-        "Copilot"
+        "Gemini"
       ],
-      "kart_aciklama": "Bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun.",
-      "ne_ise_yarar": "Bu prompt, bebeğinizin yaşını ve günlük rutinini yapay zekâya düzenli bir biçimde anlatmanızı sağlar. Yapay zekâ bu bilgilere göre size özel bir günlük uyku planı taslağı hazırlar. Bebeğinizin ihtiyaçları değiştikçe aynı promptu yeniden kullanarak planı güncelleyebilirsiniz.",
+      "kart_aciklama": "Bebeğinizin yaşına, uyku alışkanlıklarına ve günlük yaşam düzeninize göre kişiselleştirilmiş uyku planları oluşturun. Gün içerisinde değişen uyku saatlerini yapay zekâyla değerlendirin ve bebeğinizin rutinine uygun öneriler alın.",
+      "ne_ise_yarar": "Bebeğinizin yaşına, uyku alışkanlıklarına ve günlük yaşam düzeninize göre kişiselleştirilmiş uyku planları oluşturun. Gün içerisinde değişen uyku saatlerini yapay zekâyla değerlendirin ve bebeğinizin rutinine uygun öneriler alın. Prompt, yapay zekâyı tek seferlik bir program yerine sizinle her gün ilerleyen bir uyku planlama asistanına dönüştürür.",
       "kimler": [
         "Bebeğinin günlük uyku düzenini planlamak isteyen anne ve babalar",
         "Rutin oluşturmaya yeni başlayan aileler",
         "Bebeğin bakımını paylaşan büyükanne, büyükbaba ve bakıcılar"
       ],
       "nasil": [
-        "“Promptu Kopyala” butonuna basın.",
-        "ChatGPT ya da kullandığınız yapay zekâ aracını açıp promptu yapıştırın.",
-        "Promptta sizin doldurmanız gereken boş alanlara bebeğinizin bilgilerini yazın.",
-        "Gönderin; oluşan planı rutininize göre birlikte düzenleyin. Bebeğiniz büyüdükçe aynı promptu yeniden kullanabilirsiniz."
+        "“Promptu Kopyala” butonuna basın ya da “ChatGPT’de Aç” ile doğrudan başlayın.",
+        "ChatGPT, Claude veya Gemini’de yeni bir sohbet açıp promptu yapıştırın.",
+        "“Bebeğimin Bilgileri” bölümündeki 18 boş alanı [ ] doldurun. Bilmediğiniz alanları boş bırakabilirsiniz; yapay zekâ plan yapmadan önce eksik bilgileri size soracaktır.",
+        "Gün içinde bebeğinizin uyandığı, beslendiği ve uyuduğu saatleri aynı sohbete yazın; plan her yeni bilgiye göre güncellenir.",
+        "Ertesi günlerde de aynı sohbetten devam edin; günlük ve haftalık değerlendirme isteyebilirsiniz."
       ],
-      "uyari": "Bu prompt, bebeklerin günlük uyku düzeninin planlanmasına yardımcı olmak amacıyla hazırlanmıştır. Tıbbi tavsiye, teşhis veya tedavi niteliği taşımaz. Çocuk doktorunun veya ilgili sağlık uzmanının değerlendirmesinin yerini tutmaz.",
+      "uyari": "Bu prompt, yapay zekâ destekli bir planlama aracıdır. Profesyonel uyku danışmanlığı, tıbbi teşhis veya tedavi yerine geçmez. Bebeklerin günlük uyku düzeninin planlanmasına yardımcı olmak amacıyla hazırlanmıştır; çocuk doktorunun veya ilgili sağlık uzmanının değerlendirmesinin yerini tutmaz.",
       "seo_baslik": "Bebek Uyku Düzeni Promptu: Yapay Zekâ Uyku Planlayıcısı | Buse Digital",
-      "seo_aciklama": "Ücretsiz ChatGPT promptu ile bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun. Kopyalayın, doldurun, kullanın.",
+      "seo_aciklama": "Ücretsiz Türkçe ChatGPT promptu ile bebeğinizin yaşına ve günlük düzeninize göre kişiselleştirilmiş uyku planı oluşturun. Kopyalayın, doldurun, kullanın.",
       "anahtar_kelimeler": [
         "bebek uyku düzeni promptu",
         "yapay zekâ uyku planlayıcısı",
@@ -94,7 +94,34 @@
         "Türkçe yapay zekâ promptları"
       ],
       "tarih": "2026-12-04",
-      "metin_dosyasi": "bebek-uyku-promptu.txt"
+      "metin_dosyasi": "bebek-uyku-promptu.txt",
+      "koleksiyon": "yapay-zekayla-annelik",
+      "bilgiler": [
+        [
+          "Prompt türü",
+          "Kişiselleştirilebilir AI Asistanı"
+        ],
+        [
+          "Kişiselleştirme alanı",
+          "18"
+        ],
+        [
+          "Kullanım",
+          "Tekrar kullanılabilir"
+        ],
+        [
+          "Dil",
+          "Türkçe"
+        ],
+        [
+          "Erişim",
+          "Ücretsiz"
+        ],
+        [
+          "Uyumlu araçlar",
+          "ChatGPT, Claude, Gemini"
+        ]
+      ]
     }
   ],
   "paketler": [

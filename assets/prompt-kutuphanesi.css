@@ -93,3 +93,7 @@
 /* site genel stillerine karşı netleştirme */
 .pk .pk-pack h2{color:#fff!important}.pk .pk-pack .pk-pack-sub{color:var(--pk-lav)!important}
 .pk .pk-search input,.pk .pk-search input:focus{border:0!important;box-shadow:none!important;outline:0!important;background:transparent!important;padding:0!important;min-height:46px;border-radius:0!important}
+.pk-info{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:0 0 20px;position:relative;z-index:1}
+.pk-info div{background:#fff;border:1px solid var(--pk-cizgi);border-radius:14px;padding:10px 14px}
+.pk-info dt{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pk-mor);font-weight:600}
+.pk-info dd{margin:4px 0 0;font-size:15px;color:var(--pk-lac);font-weight:600}.pk-info dd a{color:var(--pk-koyu)}

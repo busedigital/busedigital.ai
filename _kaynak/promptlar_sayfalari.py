@@ -10,7 +10,7 @@ import json, os, re, html, urllib.parse
 
 DATA = '_kaynak/promptlar.json'
 TXT = '_kaynak/promptlar/'
-CSS_V = '20261204b'
+CSS_V = '20261204c'
 EDITOR = 'Buse Vatansever'
 PID = 'https://busedigitalstudio.com/hakkimda.html#buse-vatansever'
 
@@ -136,7 +136,14 @@ def build(SITE, E, page):
         else:
             prompt_block = ('<div class="pk-prompt pk-prompt-wait" id="tam-metin"><h2>Tam prompt metni</h2>'
                             '<p>Prompt metni hazırlanıyor ve çok yakında bu sayfada olacak. Kopyalama ve ChatGPT’de açma butonları metin eklendiğinde burada görünecek.</p></div>')
-        warn = (f'<aside class="pk-warn" role="note"><strong>Sağlık ve güvenlik açıklaması</strong><p>{E(p["uyari"])}</p></aside>' if p.get('uyari') else '')
+        warn = (f'<aside class="pk-warn" role="note"><strong>Yasal ve sağlık açıklaması</strong><p>{E(p["uyari"])}</p></aside>' if p.get('uyari') else '')
+        packs_by_id = {k['id']: k for k in d.get('paketler', [])}
+        info = list(p.get('bilgiler', []))
+        if p.get('koleksiyon') in packs_by_id:
+            k = packs_by_id[p['koleksiyon']]
+            info.insert(0, ['Koleksiyon', f'<a href="/prompt-kutuphanesi.html#{k["id"]}">{E(k["ad"])}</a>'])
+        info_html = ''.join(f'<div><dt>{E(a)}</dt><dd>{b if b.startswith("<a ") else E(b)}</dd></div>' for a, b in info)
+        info_html = f'<dl class="pk-info">{info_html}</dl>' if info_html else ''
         kimler = ''.join(f'<li>{E(x)}</li>' for x in p.get('kimler', []))
         nasil = ''.join(f'<li>{E(x)}</li>' for x in p.get('nasil', []))
         main = f'''<main class="bd-sv pk pk-detail">
@@ -145,6 +152,7 @@ def build(SITE, E, page):
 <h1>{E(p["baslik"])}</h1><p class="pk-lead">{E(p["altbaslik"])}</p>
 <div class="pk-badges">{badges(p)}</div>
 <p class="pk-meta">Kullanılabilecek araçlar: <strong>{E(tools)}</strong> · Hazırlayan: <a href="/hakkimda.html">{EDITOR}</a></p>
+{info_html}
 {'<a class="pk-btn" href="#tam-metin">Prompta git ↓</a>' if p['hazir'] else ''}</header>
 
 <div class="pk-detail-grid">
