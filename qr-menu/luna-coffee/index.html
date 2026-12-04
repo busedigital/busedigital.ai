@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luna Coffee &amp; Bistro · Menü</title>
+  <meta name="description" content="Luna Coffee & Bistro dijital menü">
+  <meta name="theme-color" content="#5b3a24">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- KAPAK -->
+  <header class="hero">
+    <img class="hero__cover" id="cover" src="img/cover.svg" alt="" width="1200" height="700" fetchpriority="high">
+    <div class="hero__top">
+      <div class="lang" role="group" aria-label="Dil / Language" id="lang"></div>
+    </div>
+    <div class="hero__body">
+      <img class="hero__logo" id="logo" src="img/logo.svg" alt="" width="88" height="88">
+      <h1 class="hero__name" id="bizName">Luna Coffee &amp; Bistro</h1>
+      <p class="hero__tag" id="bizTag"></p>
+      <ul class="hero__info" id="bizInfo"></ul>
+    </div>
+  </header>
+
+  <!-- ARAMA + KATEGORİLER (yapışkan bar) -->
+  <div class="bar" id="bar">
+    <div class="bar__inner">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" id="q" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="search__clear" id="qClear" hidden aria-label="Temizle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </label>
+      <nav class="cats" id="cats" aria-label="Kategoriler"></nav>
+    </div>
+  </div>
+
+  <!-- MENÜ -->
+  <main class="menu" id="menu">
+    <p class="demo" id="demo" hidden></p>
+    <div id="sections"></div>
+    <div class="empty" id="empty" hidden>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="28" r="16"/><path d="m40 40 12 12"/><path d="M22 28h12"/></svg>
+      <p id="emptyText"></p>
+    </div>
+    <section class="legend" id="legend"></section>
+  </main>
+
+  <!-- ALT BİLGİ -->
+  <footer class="foot" id="foot"></footer>
+
+  <!-- ÜRÜN DETAY PENCERESİ -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__backdrop" data-close></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+      <button type="button" class="sheet__close" data-close aria-label="Kapat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <noscript><p style="padding:24px;text-align:center">Menüyü görüntülemek için tarayıcınızda JavaScript açık olmalıdır.</p></noscript>
+
+  <script src="data/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

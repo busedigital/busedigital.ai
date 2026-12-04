@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2e4c9"/><stop offset="1" stop-color="#e3cda6"/></linearGradient>
+<radialGradient id="light" cx=".25" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="sh2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+<radialGradient id="plate" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fffdf9"/><stop offset=".8" stop-color="#f4eee5"/><stop offset="1" stop-color="#e6ddd0"/></radialGradient>
+<radialGradient id="cup" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e2d6"/></radialGradient>
+
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#light)"/>
+<ellipse cx="314" cy="322" rx="220" ry="220" fill="#3b2516" opacity=".22" filter="url(#sh)"/><circle cx="300" cy="300" r="220" fill="url(#plate)"/><circle cx="300" cy="300" r="162.8" fill="none" stroke="#e3d9cb" stroke-width="3"/><circle cx="300" cy="300" r="148" fill="#b06a2a"/><circle cx="297" cy="306" r="146" fill="#b06a2a"/><circle cx="294" cy="312" r="144" fill="#b06a2a"/><circle cx="296" cy="292" r="140" fill="#d99a4e"/><circle cx="296" cy="292" r="118" fill="#e7b46a"/><path d="M200 260 Q260 230 300 270 T400 300 Q360 340 300 320 T210 330Z" fill="#a8541c" opacity=".75"/><circle cx="250" cy="250" r="16" fill="#3c2a6b"/><circle cx="245" cy="245" r="4" fill="#fff" opacity=".5"/><circle cx="330" cy="230" r="16" fill="#3c2a6b"/><circle cx="325" cy="225" r="4" fill="#fff" opacity=".5"/><circle cx="350" cy="330" r="16" fill="#3c2a6b"/><circle cx="345" cy="325" r="4" fill="#fff" opacity=".5"/><circle cx="270" cy="350" r="16" fill="#3c2a6b"/><circle cx="265" cy="345" r="4" fill="#fff" opacity=".5"/><circle cx="300" cy="290" r="16" fill="#3c2a6b"/><circle cx="295" cy="285" r="4" fill="#fff" opacity=".5"/><path d="M220 318 C196 300 206 278 220 286 C234 278 244 300 220 318Z" fill="#d63a3a"/><path d="M380 288 C356 270 366 248 380 256 C394 248 404 270 380 288Z" fill="#d63a3a"/><rect x="282" y="270" width="34" height="26" rx="5" fill="#fff3c4"/>
+</svg>

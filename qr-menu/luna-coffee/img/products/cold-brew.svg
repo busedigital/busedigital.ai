@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe3cc"/><stop offset="1" stop-color="#c6cca8"/></linearGradient>
+<radialGradient id="light" cx=".25" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="sh2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+<radialGradient id="plate" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fffdf9"/><stop offset=".8" stop-color="#f4eee5"/><stop offset="1" stop-color="#e6ddd0"/></radialGradient>
+<radialGradient id="cup" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e2d6"/></radialGradient>
+
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#light)"/>
+<ellipse cx="300" cy="520" rx="140" ry="20" fill="#2d3320" opacity=".25" filter="url(#sh2)"/><clipPath id="gc"><path d="M205 170 L395 170 L380 505 Q300 520 220 505Z"/></clipPath><g clip-path="url(#gc)"><rect x="190" y="205" width="220" height="302" fill="#4a2814"/><rect x="214" y="189" width="52" height="52" rx="10" fill="#fff" opacity=".45" transform="rotate(-12 240 215)"/><rect x="274" y="209" width="52" height="52" rx="10" fill="#fff" opacity=".45" transform="rotate(18 300 235)"/><rect x="319" y="184" width="52" height="52" rx="10" fill="#fff" opacity=".45" transform="rotate(-6 345 210)"/><rect x="249" y="254" width="52" height="52" rx="10" fill="#fff" opacity=".45" transform="rotate(8 275 280)"/><rect x="309" y="269" width="52" height="52" rx="10" fill="#fff" opacity=".45" transform="rotate(-20 335 295)"/></g><rect x="318" y="70" width="16" height="300" rx="8" fill="#5b3a24" transform="rotate(12 326 220)"/><path d="M205 170 L395 170 L380 505 Q300 520 220 505Z" fill="#fff" opacity=".12" stroke="#fff" stroke-opacity=".8" stroke-width="5"/><path d="M222 190 L236 480" stroke="#fff" stroke-opacity=".6" stroke-width="10" stroke-linecap="round"/><ellipse cx="300" cy="170" rx="95" ry="12" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="4"/><path d="M380 160 q40 -30 70 -10 q-30 10 -40 40z" fill="#e2893a"/>
+</svg>
