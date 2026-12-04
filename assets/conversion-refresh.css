@@ -238,3 +238,14 @@ html body .bd-standalone-mobile-menu .bd-mm-sub a:hover{background:rgba(118,97,1
 html body .bd-standalone-mobile[open]>summary{font-size:0!important}
 html body .bd-standalone-mobile[open]>summary::after{content:"Kapat";font:600 14px Inter,Manrope,Arial,sans-serif}
 }
+
+/* Menü düzeni (Aralık 2026): daha dengeli harf aralığı ve eşit bağlantı boşlukları */
+html body .site-header nav{gap:22px!important}
+html body .bd-standalone-primary{gap:22px!important}
+html body .site-header nav>a,html body .bd-nav-trigger>span,html body .bd-standalone-primary>a,html body .bd-standalone-primary>details:not(.bd-blog-mini)>summary{letter-spacing:.035em!important}
+html body .bd-blog-group{margin-left:-18px!important}
+html body .bd-blog-mini{margin-left:-18px!important}
+html body .bd-blog-group .bd-blog-chevron svg{width:14px!important;height:14px!important}
+html body .bd-nav-trigger svg{width:14px!important;height:14px!important}
+html body .bd-standalone-primary>details>summary svg{width:14px!important;height:14px!important}
+html body .bd-blog-group .bd-blog-chevron{width:auto!important;min-width:18px!important;padding:0 2px!important;display:inline-flex!important;align-items:center;justify-content:center}
