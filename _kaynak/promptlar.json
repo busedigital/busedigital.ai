@@ -53,6 +53,91 @@
   ],
   "promptlar": [
     {
+      "slug": "ek-gida-promptu",
+      "baslik": "Bebeğinize Özel Yapay Zekâ Ek Gıda Planlayıcısı",
+      "altbaslik": "Bebeğinizin yaşına ve ihtiyaçlarına göre 7 günlük ek gıda menüsü, pratik tarifler ve haftalık alışveriş listesi oluşturun.",
+      "kategori": "anne-bebek",
+      "erisim": "ucretsiz",
+      "etiketler": [
+        "Ücretsiz",
+        "Kişiselleştirilebilir",
+        "Tekrar Kullanılabilir"
+      ],
+      "kisisellestirilebilir": true,
+      "araclar": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "koleksiyon": "yapay-zekayla-annelik",
+      "bilgiler": [
+        [
+          "Prompt türü",
+          "Kişiselleştirilebilir AI Asistanı"
+        ],
+        [
+          "Hedef yaş grubu",
+          "6–23 ay"
+        ],
+        [
+          "Kişiselleştirme alanı",
+          "17"
+        ],
+        [
+          "Görev sayısı",
+          "12"
+        ],
+        [
+          "Çalışma kuralı",
+          "12"
+        ],
+        [
+          "Kullanım",
+          "Tekrar kullanılabilir"
+        ],
+        [
+          "Dil",
+          "Türkçe"
+        ],
+        [
+          "Erişim",
+          "Ücretsiz"
+        ],
+        [
+          "Uyumlu araçlar",
+          "ChatGPT, Claude, Gemini"
+        ]
+      ],
+      "kart_aciklama": "Her gün bebeğinize ne yedireceğinizi düşünmekten yoruldunuz mu? Bebeğinizin yaşına, beslenme alışkanlıklarına, alerjilerine ve evinizde bulunan malzemelere göre kişiselleştirilmiş haftalık menüler, pratik tarifler ve alışveriş listeleri oluşturun.",
+      "ne_ise_yarar": "Her gün bebeğinize ne yedireceğinizi düşünmekten yoruldunuz mu? Bebeğinizin yaşına, beslenme alışkanlıklarına, alerjilerine ve evinizde bulunan malzemelere göre kişiselleştirilmiş haftalık menüler, pratik tarifler ve alışveriş listeleri oluşturun. Prompt, yapay zekâyı bebeğinizin her gün ne yediğine göre menüyü güncelleyen bir ek gıda planlama asistanına dönüştürür.",
+      "kimler": [
+        "Ek gıdaya başlamış 6–23 aylık bebeklerin anne ve babaları",
+        "Her gün ne pişireceğini planlamakta zorlanan yoğun ebeveynler",
+        "Aile yemeklerini bebeğine güvenli şekilde uyarlamak isteyenler",
+        "Bebeğin beslenmesini paylaşan büyükanne, büyükbaba ve bakıcılar"
+      ],
+      "nasil": [
+        "“Promptu Kopyala” butonuna basın ya da “ChatGPT’de Aç” ile doğrudan başlayın.",
+        "ChatGPT, Claude veya Gemini’de yeni bir sohbet açıp promptu yapıştırın.",
+        "“Bebeğimin Bilgileri” bölümündeki 17 boş alanı [ ] doldurun. Kritik bilgiler eksikse yapay zekâ plan yapmadan önce size soracaktır.",
+        "7 günlük menüyü, tarifleri ve alışveriş listesini alın.",
+        "Her gün bebeğinizin ne yediğini aynı sohbete yazın; sonraki menü buna göre güncellenir."
+      ],
+      "uyari": "Bu prompt, yapay zekâ destekli bir beslenme planlama yardımcısıdır. Çocuk doktorunun veya diyetisyenin değerlendirmesinin, tıbbi teşhis ve tedavinin yerini tutmaz.",
+      "seo_baslik": "ChatGPT Ek Gıda Planlayıcısı | Ücretsiz Bebek Beslenme Promptu",
+      "seo_aciklama": "Bebeğinize özel 7 günlük ek gıda menüsü, pratik tarifler ve alışveriş listesi oluşturabileceğiniz ücretsiz, kişiselleştirilebilir ChatGPT promptunu keşfedin.",
+      "anahtar_kelimeler": [
+        "ChatGPT ek gıda promptu",
+        "bebek beslenme planlayıcısı",
+        "haftalık ek gıda menüsü",
+        "yapay zekâ bebek beslenmesi",
+        "ücretsiz anne bebek promptları",
+        "kişiselleştirilebilir ChatGPT promptları"
+      ],
+      "tarih": "2026-12-04T13:30:00+03:00",
+      "metin_dosyasi": "ek-gida-promptu.txt"
+    },
+    {
       "slug": "bebek-uyku-promptu",
       "baslik": "Bebeğinize Özel Yapay Zekâ Uyku Planlayıcısı",
       "altbaslik": "Bebeğinizin yaşına ve günlük rutinine göre kişiselleştirilebilir uyku planı oluşturun.",
@@ -93,7 +178,7 @@
         "ücretsiz ChatGPT promptları",
         "Türkçe yapay zekâ promptları"
       ],
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-04T13:15:00+03:00",
       "metin_dosyasi": "bebek-uyku-promptu.txt",
       "koleksiyon": "yapay-zekayla-annelik",
       "bilgiler": [
