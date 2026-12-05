@@ -217,9 +217,369 @@
       "aciklama": "Bebek uykusundan ek gıdaya, gelişim aktivitelerinden annenin günlük yaşamına kadar birçok konuda kişiselleştirilmiş yapay zekâ desteği alabileceğiniz kapsamlı bir dijital koleksiyon.",
       "kategori": "anne-bebek",
       "adet": 50,
-      "durum": "yakinda",
-      "fiyat": null,
-      "satin_al_url": null
+      "durum": "satista",
+      "fiyat": "1.000 TL",
+      "satin_al_url": "https://www.shopier.com/busedigitall/53826627",
+      "sayfa": "yapay-zekayla-annelik",
+      "sayfa_sayisi": 275,
+      "format": "Dijital PDF",
+      "gorseller": [
+        [
+          "tanitim-1-ana-gorsel.webp",
+          "Yapay Zekâyla Annelik tam set kapağı: 50 kişisel asistan, 9 bölüm, 275 sayfa, dijital PDF"
+        ],
+        [
+          "tanitim-2-icerik.webp",
+          "Koleksiyondaki 9 bölüm ve her bölümdeki asistan sayısı"
+        ],
+        [
+          "tanitim-3-ic-sayfalar.webp",
+          "PDF'in iç sayfalarından örnekler: bölüm ayracı, prompt sayfası ve içindekiler"
+        ],
+        [
+          "tanitim-4-nasil-calisir.webp",
+          "Asistanların 3 adımda nasıl kullanıldığı ve örnek bir sohbet"
+        ],
+        [
+          "tanitim-5-neden.webp",
+          "Koleksiyonun öne çıkan özellikleri: kişiye özel, her alanı kapsayan, güvenlik öncelikli"
+        ]
+      ],
+      "bolumler": [
+        {
+          "no": 1,
+          "ad": "Bebek Uykusu ve Günlük Rutin",
+          "ikon": "moon",
+          "promptlar": [
+            [
+              "01",
+              "Kapsamlı Bebek Uyku ve Takip Asistanı"
+            ],
+            [
+              "02",
+              "Şefkatli Desteksiz Uykuya Geçiş Asistanı"
+            ],
+            [
+              "03",
+              "Gündüz Uykuları ve Uyku Geçişleri Asistanı"
+            ],
+            [
+              "04",
+              "Gece Uyanmaları Gözlem Asistanı"
+            ],
+            [
+              "05",
+              "Uyku Düzeni Bozulduğunda Toparlanma Asistanı"
+            ],
+            [
+              "06",
+              "Anne ve Bebeğe Özel 24 Saatlik Rutin Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 2,
+          "ad": "Bebek Beslenmesi ve Mutfak Planlaması",
+          "ikon": "bowl",
+          "promptlar": [
+            [
+              "07",
+              "Kapsamlı Ek Gıda ve Beslenme Takip Asistanı"
+            ],
+            [
+              "08",
+              "Ek Gıdaya Başlangıç ve Yeni Besin Tanıştırma Asistanı"
+            ],
+            [
+              "09",
+              "BLW ve Yaşa Uygun Güvenli Besin Sunumu Asistanı"
+            ],
+            [
+              "10",
+              "Yemek Yemeyi Reddeden ve Seçici Beslenen Bebekler İçin Beslenme Asistanı"
+            ],
+            [
+              "11",
+              "Besin Alerjisi ve Reaksiyon Gözlem Günlüğü"
+            ],
+            [
+              "12",
+              "Anne Sütü ve Formül Mama Beslenme Kayıt Asistanı"
+            ],
+            [
+              "13",
+              "Ekonomik Bebek Menüsü, Pratik Tarif ve Mutfak Hazırlık Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 3,
+          "ad": "Bebek Gelişimi ve Öğrenme",
+          "ikon": "sprout",
+          "promptlar": [
+            [
+              "14",
+              "Ay Ay Bebek Gelişimi Gözlem Asistanı"
+            ],
+            [
+              "15",
+              "Kaba Motor Becerilerini Destekleme Asistanı"
+            ],
+            [
+              "16",
+              "İnce Motor Becerilerini Destekleme Asistanı"
+            ],
+            [
+              "17",
+              "Dil ve İletişim Gelişimini Destekleme Asistanı"
+            ],
+            [
+              "18",
+              "Bilişsel Gelişim ve Problem Çözme Etkinlikleri Asistanı"
+            ],
+            [
+              "19",
+              "Sosyal ve Duygusal Gelişimi Destekleme Asistanı"
+            ],
+            [
+              "20",
+              "Bebeğin Bağımsızlık ve Günlük Yaşam Becerilerini Destekleme Asistanı"
+            ],
+            [
+              "21",
+              "Bebeğin İlgi Alanları ve Öğrenme Tercihlerini Gözlemleme Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 4,
+          "ad": "Evde Oyun ve Etkinlikler",
+          "ikon": "blocks",
+          "promptlar": [
+            [
+              "22",
+              "Montessori Yaklaşımıyla Ev Ortamı ve Etkinlik Asistanı"
+            ],
+            [
+              "23",
+              "Evdeki Malzemelerle Oyun Asistanı"
+            ],
+            [
+              "24",
+              "Duyusal Oyun Asistanı"
+            ],
+            [
+              "25",
+              "Ekransız Haftalık Etkinlik Planı Asistanı"
+            ],
+            [
+              "26",
+              "Oyuncak ve Kitap Rotasyonu Asistanı"
+            ],
+            [
+              "27",
+              "Bebeğe Özel Masal, Ninni ve Şarkı Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 5,
+          "ad": "Bebek Bakımı, Güvenliği ve Davranışları",
+          "ikon": "shield",
+          "promptlar": [
+            [
+              "28",
+              "Bebek Ağlama ve Huzursuzluk Gözlem Asistanı"
+            ],
+            [
+              "29",
+              "Diş Çıkarma Dönemi Konfor ve Gözlem Asistanı"
+            ],
+            [
+              "30",
+              "Bebek Sağlık Günlüğü ve Doktor Randevusu Hazırlık Asistanı"
+            ],
+            [
+              "31",
+              "Bebeğe Özel Ev Güvenliği Kontrol Asistanı"
+            ],
+            [
+              "32",
+              "Ayrılık Kaygısı ve Güvenli Bağlanmayı Destekleme Asistanı"
+            ],
+            [
+              "33",
+              "Öfke, İnatlaşma ve Yoğun Duygularla Şefkatli İletişim Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 6,
+          "ad": "Annenin Duygusal ve Kişisel Yaşamı",
+          "ikon": "heart",
+          "promptlar": [
+            [
+              "34",
+              "Annenin Zihinsel Yükünü Hafifletme Asistanı"
+            ],
+            [
+              "35",
+              "Anne Tükenmişliği Farkındalık ve Destek Planlama Asistanı"
+            ],
+            [
+              "36",
+              "Annelik Suçluluğu ve Mükemmel Anne Olma Baskısıyla Baş Etme Asistanı"
+            ],
+            [
+              "37",
+              "Annelik Sonrası Kendini Yeniden Keşfetme Asistanı"
+            ],
+            [
+              "38",
+              "Annenin Kişisel Bakım ve İhtiyaçlarını Planlama Asistanı"
+            ],
+            [
+              "39",
+              "Annenin Duygusal Günlüğü ve Öz Şefkat Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 7,
+          "ad": "Annenin Zaman Yönetimi",
+          "ikon": "clock",
+          "promptlar": [
+            [
+              "40",
+              "Çalışan Anneler İçin İş ve Bebek Bakımı Planlayıcısı"
+            ],
+            [
+              "41",
+              "Evden Çalışan Anneler İçin Verimlilik Asistanı"
+            ],
+            [
+              "42",
+              "Bebekli Evler İçin Temizlik ve Ev İşleri Planlayıcısı"
+            ],
+            [
+              "43",
+              "Annenin Dinlenme ve Kendine Zaman Ayırma Asistanı"
+            ],
+            [
+              "44",
+              "Annenin Kişisel Hedeflerine ve Kariyerine Dönüş Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 8,
+          "ad": "Aile Yaşamı ve Sorumluluk Paylaşımı",
+          "ikon": "house",
+          "promptlar": [
+            [
+              "45",
+              "Ebeveynler Arası Görev ve Sorumluluk Paylaşımı Asistanı"
+            ],
+            [
+              "46",
+              "Bebekli Hayatta Eşler Arası İletişim ve Ortak Zaman Planlayıcısı"
+            ],
+            [
+              "47",
+              "Bebeğin Bakıcı, Aile Büyüğü veya Kreşe Uyum Asistanı"
+            ]
+          ]
+        },
+        {
+          "no": 9,
+          "ad": "Alışveriş, Bütçe ve Seyahat",
+          "ikon": "bag",
+          "promptlar": [
+            [
+              "48",
+              "Anne ve Bebek Alışverişi, İhtiyaç Analizi ve Bütçe Asistanı"
+            ],
+            [
+              "49",
+              "Bebekle Seyahat, Tatil ve Dışarı Çıkma Planlayıcısı"
+            ],
+            [
+              "50",
+              "Bebeğin Özel Günleri, Anıları ve Aile Organizasyonları Asistanı"
+            ]
+          ]
+        }
+      ],
+      "seo_baslik": "Yapay Zekâyla Annelik: 50 Kişiselleştirilebilir Anne ve Bebek Promptu | Buse Digital",
+      "seo_aciklama": "0–36 ay bebeği olan anneler için 50 kişiselleştirilebilir yapay zekâ asistanı: uyku, beslenme, gelişim, oyun, bakım ve annenin kendi hayatı. 275 sayfalık dijital PDF.",
+      "anahtar_kelimeler": [
+        "anne bebek promptları",
+        "ChatGPT bebek uyku promptu",
+        "ek gıda yapay zekâ",
+        "yapay zekâ annelik",
+        "Türkçe ChatGPT promptları"
+      ],
+      "uzun_aciklama": [
+        "Gece kaç kez uyandığını not etmeye çalışırken ek gıda listesini, aşı tarihini ve kendi yorgunluğunuzu aynı anda aklınızda tutmaya çalışıyorsanız yalnız değilsiniz. Yapay Zekâyla Annelik, bu yükü biraz olsun hafifletmek için hazırlanmış 50 kişiselleştirilebilir yapay zekâ asistanından oluşan bir koleksiyon.",
+        "Her asistan, ChatGPT, Claude veya Gemini gibi bir yapay zekâ sohbetini bebeğinize ve ailenize göre çalışan kişisel bir yardımcıya dönüştürür. Bebeğinizin yaşını, düzenini ve sizin koşullarınızı bir kez yazarsınız; asistan genel tavsiyeler yerine size özel bir plan hazırlar. Aynı sohbete kayıtlarınızı ekledikçe plan da her hafta yeniden şekillenir.",
+        "Koleksiyon 9 bölümden oluşur: bebek uykusu ve günlük rutin, beslenme ve mutfak planlaması, gelişim ve öğrenme, evde oyun ve etkinlikler, bakım, güvenlik ve davranışlar. Son dört bölüm ise annenin kendisine ayrıldı: duygusal ve kişisel yaşam, zaman yönetimi, aile içi sorumluluk paylaşımı, alışveriş, bütçe ve seyahat.",
+        "Her asistanın kendi sayfasında kimler için olduğu, nasıl kullanılacağı, kopyalanmaya hazır prompt metni, BÜYÜK HARFLE yazılmış özel komutlar ve örnek mesajlar yer alır. KAYIT, HAFTALIK veya ÖZET gibi komutlarla aynı sohbette kaldığınız yerden devam edebilir, sohbet uzadığında her şeyi yeni bir sohbete tek blokta taşıyabilirsiniz.",
+        "Asistanlar güvenlik önceliğiyle yazıldı: teşhis koymaz, ilaç ya da doz önermez, belirsiz durumlarda doktora, acil durumlarda 112'ye yönlendirir. Annenin ruh sağlığıyla ilgili asistanlar terapi sunmaz; doğum sonrası zorlanma belirtilerinde profesyonel desteğe yönlendirir. Kişisel bilgilerinizi korumak için takma adla çalışır."
+      ],
+      "neler_var": [
+        [
+          "50 kişiselleştirilebilir asistan",
+          "Her biri ayrı bir ihtiyaca odaklanır, birbirini tekrar etmez ve gerektiğinde ilgili asistana yönlendirir."
+        ],
+        [
+          "Doldurulabilir form",
+          "Bebeğinize ve size dair bilgileri köşeli parantezlere yazarsınız; bilmediklerinizi boş bırakabilirsiniz."
+        ],
+        [
+          "Özel komutlar",
+          "KAYIT, HAFTALIK, ÖZET gibi kısa komutlarla aynı sohbeti her gün kullanmaya devam edersiniz."
+        ],
+        [
+          "Örnek mesajlar",
+          "Her asistan için gerçek hayattan örnek mesajlarla nasıl başlayacağınızı görürsünüz."
+        ],
+        [
+          "Güvenlik ve gizlilik",
+          "Teşhis ve ilaç önerisi yok; acil durum yönlendirmeleri ve takma adla çalışma kuralları her promptta var."
+        ],
+        [
+          "275 sayfalık PDF",
+          "Marka renkleriyle tasarlanmış, içindekiler sayfasından tıklanabilir, telefonda ve bilgisayarda okunabilir."
+        ]
+      ],
+      "sss": [
+        [
+          "Bu ürün neyi içeriyor?",
+          "50 kişiselleştirilebilir yapay zekâ asistanının tamamını içeren, 9 bölümden oluşan 275 sayfalık tek bir dijital PDF dosyası."
+        ],
+        [
+          "Ürünü nasıl teslim alırım?",
+          "Satın alma ve ödeme Shopier üzerinden yapılır. Ödemenin ardından PDF dosyası Shopier üzerinden size iletilir."
+        ],
+        [
+          "Hangi yapay zekâ araçlarıyla kullanabilirim?",
+          "ChatGPT, Claude ve Gemini gibi sohbet tabanlı yapay zekâ araçlarıyla kullanabilirsiniz. Ücretsiz sürümlerle de çalışır."
+        ],
+        [
+          "Telefondan kullanabilir miyim?",
+          "Evet. PDF'teki prompt metnini telefonunuzda seçip kopyalayabilir ve yapay zekâ uygulamasına yapıştırabilirsiniz. Uzun promptları kopyalamak tablette veya bilgisayarda daha rahattır."
+        ],
+        [
+          "Asistanlar doktorun yerine geçer mi?",
+          "Hayır. Asistanlar planlama ve gözlem için hazırlandı; teşhis koymaz, ilaç önermez. Bebeğinizin sağlığıyla ilgili kararlarda çocuk doktorunuza danışın, acil durumlarda 112'yi arayın."
+        ],
+        [
+          "Dosyayı başkalarıyla paylaşabilir miyim?",
+          "Hayır. Koleksiyon yalnızca satın alan kişinin kişisel kullanımı içindir; izinsiz kopyalanamaz, çoğaltılamaz, paylaşılamaz ve satılamaz."
+        ]
+      ],
+      "uyari": "Bu koleksiyondaki asistanlar genel bilgilendirme ve planlama amacıyla hazırlanmıştır; doktor, psikolog veya başka bir uzmanın değerlendirmesi yerine geçmez, teşhis koymaz ve tedavi önermez. Yapay zekâ yanıtları hatalı veya eksik olabilir. Bebeğinizde ya da sizde acil bir belirti olduğunda hemen 112'yi arayın.",
+      "fiyat_notu": "Lansmana özel fiyat"
     }
   ]
 }

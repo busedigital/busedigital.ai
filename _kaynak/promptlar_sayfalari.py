@@ -10,7 +10,7 @@ import json, os, re, html, urllib.parse
 
 DATA = '_kaynak/promptlar.json'
 TXT = '_kaynak/promptlar/'
-CSS_V = '20261204d'
+CSS_V = '20261205c'
 EDITOR = 'Buse Vatansever'
 PID = 'https://busedigitalstudio.com/hakkimda.html#buse-vatansever'
 
@@ -63,9 +63,15 @@ def build(SITE, E, page):
     for k in d.get('paketler', []):
         buy = (f'<a class="pk-btn pk-btn-light" href="{E(k["satin_al_url"])}" target="_blank" rel="noopener">Satın al{" · " + E(k["fiyat"]) if k.get("fiyat") else ""}</a>'
                if k.get('durum') == 'satista' and k.get('satin_al_url') else '<span class="pk-status">Yakında</span>')
-        packs += (f'<section class="pk-pack" id="{k["id"]}" aria-labelledby="{k["id"]}-t"><div class="pk-pack-num" aria-hidden="true">{k.get("adet", "")}</div>'
+        more = (f'<a class="pk-btn pk-btn-light" href="/{k["sayfa"]}.html">Koleksiyonu İncele <span aria-hidden="true">→</span></a>' if k.get('sayfa') else '')
+        if k.get('sayfa') and k.get('durum') == 'satista' and k.get('satin_al_url'):
+            buy = (f'<a class="pk-btn pk-btn-outline-light" href="{E(k["satin_al_url"])}" target="_blank" rel="noopener">Shopier’den Satın Al{" · " + E(k["fiyat"]) if k.get("fiyat") else ""}</a>')
+        img = (f'<a class="pk-pack-img" href="/{k["sayfa"]}.html" tabindex="-1" aria-hidden="true"><img src="/assets/promptlar/{k["id"]}/{k["gorseller"][0][0]}" alt="" width="1200" height="1200" loading="lazy"></a>'
+               if k.get('gorseller') and k.get('sayfa') else f'<div class="pk-pack-num" aria-hidden="true">{k.get("adet", "")}</div>')
+        packs += (f'<section class="pk-pack{" pk-pack-has-img" if k.get("gorseller") else ""}" id="{k["id"]}" aria-labelledby="{k["id"]}-t">{img}'
                   f'<div class="pk-pack-copy"><p class="pk-eyebrow pk-eyebrow-light">PREMIUM KOLEKSİYON · {E(cat[k["kategori"]]["ad"]).upper()}</p>'
-                  f'<h2 id="{k["id"]}-t">{E(k["ad"])}</h2><p class="pk-pack-sub">{E(k["altbaslik"])}</p><p>{E(k["aciklama"])}</p>{buy}</div></section>')
+                  f'<h2 id="{k["id"]}-t">{E(k["ad"])}</h2><p class="pk-pack-sub">{E(k["altbaslik"])}</p><p>{E(k["aciklama"])}</p>'
+                  f'<div class="pk-pack-actions">{more}{buy}</div></div></section>')
     faq = [('Promptlar ücretsiz mi?', 'Kütüphanedeki “Ücretsiz” etiketli promptları dilediğiniz kadar kopyalayıp kullanabilirsiniz. “Premium” etiketli promptlar ve koleksiyonlar ileride ayrıca satışa sunulacaktır.'),
            ('Promptları hangi yapay zekâ araçlarında kullanabilirim?', 'Promptlar ChatGPT başta olmak üzere Gemini, Claude ve Copilot gibi sohbet tabanlı yapay zekâ araçlarında kullanılabilir. Her kartta önerilen araçlar belirtilir.'),
            ('Kişiselleştirilebilir prompt ne demek?', 'Prompt içinde sizin doldurmanız gereken boş alanlar bulunur. Bu alanlara kendi bilgilerinizi yazdığınızda yapay zekâ size özel bir sonuç üretir.'),
@@ -143,7 +149,7 @@ def build(SITE, E, page):
         info = list(p.get('bilgiler', []))
         if p.get('koleksiyon') in packs_by_id:
             k = packs_by_id[p['koleksiyon']]
-            info.insert(0, ['Koleksiyon', f'<a href="/prompt-kutuphanesi.html#{k["id"]}">{E(k["ad"])}</a>'])
+            info.insert(0, ['Koleksiyon', f'<a href="{"/" + k["sayfa"] + ".html" if k.get("sayfa") else "/prompt-kutuphanesi.html#" + k["id"]}">{E(k["ad"])}</a>'])
         info_html = ''.join(f'<div><dt>{E(a)}</dt><dd>{b if b.startswith("<a ") else E(b)}</dd></div>' for a, b in info)
         info_html = f'<dl class="pk-info">{info_html}</dl>' if info_html else ''
         kimler = ''.join(f'<li>{E(x)}</li>' for x in p.get('kimler', []))
@@ -198,6 +204,10 @@ def build(SITE, E, page):
             out = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,follow">', out, count=1)
         open(p['slug'] + '.html', 'w').write(out)
     print('prompt kütüphanesi:', len(prompts), 'prompt;', sum(p['hazir'] for p in prompts), 'metni hazır')
+    import koleksiyon_sayfasi
+    for k in d.get('paketler', []):
+        if k.get('sayfa'):
+            koleksiyon_sayfasi.build(SITE, E, page, k, cat, [p for p in prompts if p.get('koleksiyon') == k['id'] and p['hazir']], css, cover)
 
 
 def cover(label, title, path):
