@@ -2362,6 +2362,8 @@ function render(){
         food:'Yiyecek - İçecek.webp',
         baby:'Anne ve Bebek.webp',
         home:'Mobilya.webp',
+        jewelry:'Taki.webp',
+        hotel:'Otel.webp',
         retail:null
       };
       const coverFile=coverFiles[key];
@@ -2389,7 +2391,7 @@ function render(){
         const placeholder=el('div','sector-pending-preview');
         placeholder.append(el('span','',label),el('small','','İçerik henüz yüklenmedi'));card.append(placeholder);
       }
-      const heading=el('div','sector-choice-caption');heading.append(el('strong','',label),el('span','',works.length?works.length+' proje · Görüntüle ↗':'Medya bekleniyor ↗'));card.append(heading);if(works.length)card.append(el('small','sector-choice-note','Görsel ve videolarda yer alan marka ile resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmasıdır.'));
+      const heading=el('div','sector-choice-caption');{const cnt=el('span','',works.length?works.length+' proje':'Medya bekleniyor');cnt.append(el('i','sector-choice-cta',works.length?' · Görüntüle ↗':' ↗'));heading.append(el('strong','',label),cnt);}card.append(heading);if(works.length)card.append(el('small','sector-choice-note','Görsel ve videolarda yer alan marka ile resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmasıdır.'));
       card.addEventListener('click',()=>{filter.value=key;const q=routeParams();q.set('sector',key);q.delete('style');fashionChoice='';beautyChoice='';history.replaceState(null,'','#/'+routeName()+'?'+q);render()});
       categoryGallery.append(card)
     });
@@ -3240,5 +3242,17 @@ document.addEventListener('DOMContentLoaded',init);var m=document.getElementById
 html body #main .studio-media-stamp,html body.bd-home-redesign #main .studio-media-stamp,html body #media-dialog .studio-media-stamp{left:auto!important;top:auto!important;right:4%!important;bottom:4%!important;transform:none!important;width:min(max(28%,64px),150px)!important;max-width:none!important;aspect-ratio:1500/534!important;font-size:0!important;gap:0!important;color:transparent!important;text-shadow:none!important;background:url(/assets/media/marka/busedigital-imza-beyaz.png) center/contain no-repeat!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))!important;opacity:.92!important}
 html body #main .studio-media-stamp>*,html body #media-dialog .studio-media-stamp>*{display:none!important}
 #work-browser .media-open:after{top:12px!important;bottom:auto!important;right:12px!important}
+</style><style id="bd-cover-title-20261211">
+/* Sektör kapakları: kategori adı ve proje sayısı görselin üstünde. İmza sağ altta kalır, bu yüzden telefonda yazı sol üste yerleşir. */
+html body #work-browser .sector-choice-card{position:relative!important}
+html body #work-browser .sector-choice-card .sector-choice-caption{position:absolute!important;left:6px!important;right:6px!important;bottom:6px!important;top:auto!important;z-index:4;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important;padding:44px 14px 12px!important;border-radius:0 0 8px 8px;background:linear-gradient(to top,rgba(22,35,56,.72),rgba(22,35,56,0))!important;pointer-events:none}
+html body #work-browser .sector-choice-card .sector-choice-caption strong{color:#fff!important;font-size:19px!important;line-height:1.2!important;max-width:62%;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+html body #work-browser .sector-choice-card .sector-choice-caption span{color:#F1EBF7!important;font-size:12.5px!important;max-width:62%;white-space:normal!important;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+html body #work-browser .sector-choice-card .sector-choice-caption i{font-style:normal}
+@media(max-width:700px){
+html body #work-browser .sector-choice-card .sector-choice-caption{top:6px!important;bottom:auto!important;padding:8px 8px 26px!important;border-radius:8px 8px 0 0;background:linear-gradient(to bottom,rgba(22,35,56,.72),rgba(22,35,56,0))!important}
+html body #work-browser .sector-choice-card .sector-choice-caption strong{font-size:13.5px!important;max-width:100%}
+html body #work-browser .sector-choice-card .sector-choice-caption span{font-size:11px!important;max-width:100%}
+html body #work-browser .sector-choice-card .sector-choice-caption .sector-choice-cta{display:none}}
 </style>
 <script id="bd-en-link">(function(){var H="/en/";function add(){var n=document.getElementById("navigation");if(!n||n.querySelector(".bd-lang-link"))return;var a=document.createElement("a");a.className="bd-lang-link";a.href=(H==="/en/"&&location.hash.indexOf("#/iletisim")===0)?"/en/contact.html":H;a.hreflang="en";a.lang="en";a.setAttribute("aria-label","English");a.textContent="EN";a.addEventListener("click",function(){try{localStorage.setItem("buse-language","en")}catch(e){}});n.appendChild(a)}add();new MutationObserver(add).observe(document.body,{childList:true,subtree:true});})();</script></body></html>
