@@ -1708,7 +1708,9 @@ html body[data-page="index.html"] main#main > #bd-featured-portfolio{display:non
 /* Hero: daha kısa, başlık yukarıda, notlar tek satır */
 @media(min-width:901px){
 html body[data-page="index.html"] main#main > section#home-start{min-height:clamp(440px,30vw,540px)!important;padding-top:0!important;padding-bottom:0!important}
-html body[data-page="index.html"] main#main > section#home-start .bd-hero-portrait{width:min(44vw,clamp(504px,34.4vw,619px))!important}
+html body[data-page="index.html"] main#main > section#home-start .bd-hero-portrait{width:auto!important;height:100%;aspect-ratio:740/773;max-width:50vw}
+html body[data-page="index.html"] main#main > section#home-start .bd-arch img{object-position:8% 100%}
+@media(min-width:901px) and (max-width:1199px){html body[data-page="index.html"] main#main > section#home-start .bd-arch img{object-position:30% 100%}html body[data-page="index.html"] main#main > section#home-start .bd-arch{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%);mask-image:linear-gradient(90deg,transparent 0,#000 5%)}}
 }
 html body[data-page="index.html"] main#main > section#home-start .hero-copy > p[style]{display:none!important}
 html body[data-page="index.html"] main#main > section#home-start .hero-caption{display:flex!important;flex-wrap:wrap!important;gap:4px 18px!important;margin:18px 0 0!important}
