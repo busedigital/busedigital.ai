@@ -2,6 +2,34 @@
   "_aciklama": "Video proje sayfalarının verisi. Yeni video eklemek için bu listeye bir kayıt ekleyip 'python3 _kaynak/build_projeler.py' çalıştırın. 'work_id' portföydeki (index.html PORTFOLIO) çalışma kimliğidir; portföydeki 'Detay' düğmesi bu sayfaya bağlanır. 'tur': konsept | kisisel-ornek | gercek-isbirligi. Gerçek olmayan müşteri, sonuç veya performans verisi yazmayın.",
   "projeler": [
     {
+      "slug": "derimod-canta-kis-koleksiyonu-yapay-zeka-reklam-videosu",
+      "work_id": "derimod-canta-kis",
+      "baslik": "Derimod Çanta | Kış Koleksiyonu",
+      "seo_title": "Derimod Çanta Yapay Zekâ Reklam Videosu (Konsept) | Buse Digital AI Creative Studio",
+      "seo_desc": "Derimod kış koleksiyonu deri çantaları için 10 saniyelik dikey yapay zekâ reklam videosu. Çanta ve aksesuar markaları için bağımsız konsept çalışma.",
+      "video": "assets/media/moda/canta-aksesuar/derimod-canta-kis-koleksiyonu.mp4",
+      "poster": "assets/posters/derimod-canta-kis-koleksiyonu-kapak.jpg",
+      "sektor": "Moda · Çanta & Aksesuar",
+      "hizmet": [
+        "AI Reklam Filmi & Video",
+        "/ai-reklam.html"
+      ],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": true,
+      "ozet": "Derimod kış koleksiyonu için hazırlanan 10 saniyelik dikey yapay zekâ reklam videosu. Büyük deri çanta ve küçük el çantası, bej tonlarda giyinmiş bir mankenle birlikte stüdyo ışığında gösteriliyor. Kamera, set ve model kullanılmadan üretildi.",
+      "konsept": [
+        "Video tek bir sahnede kuruldu: önde büyük, kroko desenli kahverengi deri çanta, yanında aynı koleksiyondan küçük el çantasını tutan manken. Fon, kıyafet ve çantalar aynı sıcak kahve-bej paletinde.",
+        "Marka adı ve “Winter Collection” yazısı üstte, “Elegance in Every Detail.” sloganı altta sabit duruyor; hareket mankende ve çantada kalıyor, böylece ürün tüm video boyunca net görünüyor."
+      ],
+      "one_cikanlar": [
+        "Çanta ve manken tek karede",
+        "Kroko deri dokusu ve fular detayları",
+        "Koleksiyona uygun sıcak renk paleti",
+        "Dikey 9:16 Reels / Story formatı"
+      ]
+    },
+    {
       "slug": "cerave-nemlendirici-losyon-yapay-zeka-reklam-videosu",
       "work_id": "cerave-moisturizing-lotion",
       "baslik": "CeraVe Nemlendirici Losyon | Karlar Arasında Nem Molası",
