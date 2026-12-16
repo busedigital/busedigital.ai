@@ -2130,9 +2130,11 @@ document.addEventListener('click',e=>{if(!e.target.closest('#navigation'))closeS
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSubmenus();document.activeElement?.blur?.()}});
 
 const dialog=$('#media-dialog');let opener;
-function closeDialog(){dialog.close();$('#dialog-content').replaceChildren();opener?.focus()}
+function closeDialog(fromPop){if(dialog.open)dialog.close();$('#dialog-content').replaceChildren();opener?.focus();if(fromPop!==true&&history.state&&history.state.bdDialog){try{history.back()}catch(e){}}}
+window.addEventListener('popstate',()=>{if(dialog&&dialog.open)closeDialog(true)});
+window.addEventListener('popstate',e=>{const y=e.state&&e.state.bdScroll;if(typeof y==='number')setTimeout(()=>window.scrollTo(0,y),120)});
 $('.close-dialog')?.addEventListener('click',closeDialog);dialog?.addEventListener('cancel',e=>{e.preventDefault();closeDialog()});dialog?.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)closeDialog()}});
-function showDialog(title,content,trigger){opener=trigger;$('#dialog-title').textContent=title;$('#dialog-content').replaceChildren(content);dialog.showModal();$('.close-dialog').focus()}
+function showDialog(title,content,trigger){opener=trigger;$('#dialog-title').textContent=title;$('#dialog-content').replaceChildren(content);if(!dialog.open)dialog.showModal();$('.close-dialog').focus();try{if(!(history.state&&history.state.bdDialog))history.pushState({bdDialog:1},'',location.href)}catch(e){}}
 function image(m,alt){const im=document.createElement('img');im.src=m.path;im.alt=alt;if(Number.isFinite(m.width)&&m.width>0)im.width=m.width;if(Number.isFinite(m.height)&&m.height>0)im.height=m.height;im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>{const p=document.createElement('p');p.className='media-error';p.textContent='Görsel yüklenemedi. Lütfen sayfayı yenileyin.';im.replaceWith(p)},{once:true});return im}
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
 /* Add verified YouTube channel and video IDs here as they become available. */
@@ -2320,14 +2322,14 @@ function render(){
   if(tab==='ai'&&chosen==='fashion'){
     subcategories.hidden=false;
     const intro=el('p','subcategory-intro','Moda koleksiyonları:');subcategories.append(intro);
-    const allFashion=el('button','subcategory-btn','Tüm Moda');allFashion.type='button';allFashion.setAttribute('aria-pressed',String(!fashionChoice));allFashion.addEventListener('click',()=>{fashionChoice='';const q=routeParams();q.set('sector','fashion');q.delete('style');history.replaceState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(allFashion);
-    fashionChoices.forEach(([key,label])=>{const btn=el('button','subcategory-btn',label);btn.type='button';btn.setAttribute('aria-pressed',String(fashionChoice===key));btn.addEventListener('click',()=>{fashionChoice=key;const q=routeParams();q.set('sector','fashion');q.set('style',key);history.replaceState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(btn)});
+    const allFashion=el('button','subcategory-btn','Tüm Moda');allFashion.type='button';allFashion.setAttribute('aria-pressed',String(!fashionChoice));allFashion.addEventListener('click',()=>{fashionChoice='';const q=routeParams();q.set('sector','fashion');q.delete('style');try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(allFashion);
+    fashionChoices.forEach(([key,label])=>{const btn=el('button','subcategory-btn',label);btn.type='button';btn.setAttribute('aria-pressed',String(fashionChoice===key));btn.addEventListener('click',()=>{fashionChoice=key;const q=routeParams();q.set('sector','fashion');q.set('style',key);try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(btn)});
   }else if(tab==='ai'&&chosen==='jewelry'){
     subcategories.hidden=false;
     subcategories.setAttribute('aria-label','Takı ve mücevherat alt kategorileri');
     subcategories.append(el('p','subcategory-intro','Takı & Mücevherat koleksiyonları:'));
-    const all=el('button','subcategory-btn','Tüm Takı & Mücevherat');all.type='button';all.setAttribute('aria-pressed',String(!jewelryChoice));all.addEventListener('click',()=>{jewelryChoice='';const q=routeParams();q.set('sector','jewelry');q.delete('style');history.replaceState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(all);
-    jewelryGroups.forEach(([key,label])=>{const btn=el('button','subcategory-btn',label);btn.type='button';btn.setAttribute('aria-pressed',String(jewelryChoice===key));btn.addEventListener('click',()=>{jewelryChoice=key;const q=routeParams();q.set('sector','jewelry');q.set('style',key);history.replaceState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(btn)});
+    const all=el('button','subcategory-btn','Tüm Takı & Mücevherat');all.type='button';all.setAttribute('aria-pressed',String(!jewelryChoice));all.addEventListener('click',()=>{jewelryChoice='';const q=routeParams();q.set('sector','jewelry');q.delete('style');try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(all);
+    jewelryGroups.forEach(([key,label])=>{const btn=el('button','subcategory-btn',label);btn.type='button';btn.setAttribute('aria-pressed',String(jewelryChoice===key));btn.addEventListener('click',()=>{jewelryChoice=key;const q=routeParams();q.set('sector','jewelry');q.set('style',key);try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(btn)});
   }else if(tab==='ai'&&chosen==='automotive'){
     subcategories.hidden=false;
     subcategories.setAttribute('aria-label','Otomotiv alt kategorileri');
@@ -2335,11 +2337,11 @@ function render(){
     const intro=el('p','subcategory-intro','Otomotiv koleksiyonları:');subcategories.append(intro);
     const all=el('button','subcategory-btn','Tüm Otomotiv');all.type='button';
     all.setAttribute('aria-pressed',String(!automotiveChoice));
-    all.addEventListener('click',()=>{automotiveChoice='';const q=routeParams();q.set('sector','automotive');q.delete('style');history.replaceState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(all);
+    all.addEventListener('click',()=>{automotiveChoice='';const q=routeParams();q.set('sector','automotive');q.delete('style');try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});subcategories.append(all);
     populated.forEach(([key,label])=>{
       const btn=el('button','subcategory-btn',label);btn.type='button';
       btn.setAttribute('aria-pressed',String(automotiveChoice===key));
-      btn.addEventListener('click',()=>{automotiveChoice=key;const q=routeParams();q.set('sector','automotive');q.set('style',key);history.replaceState(null,'','#/'+routeName()+'?'+q);render()});
+      btn.addEventListener('click',()=>{automotiveChoice=key;const q=routeParams();q.set('sector','automotive');q.set('style',key);try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});
       subcategories.append(btn)
     });
   }else subcategories.hidden=true;
@@ -2398,7 +2400,7 @@ function render(){
         placeholder.append(el('span','',label),el('small','','İçerik henüz yüklenmedi'));card.append(placeholder);
       }
       const heading=el('div','sector-choice-caption');{const cnt=el('span','',works.length?works.length+' proje':'Medya bekleniyor');cnt.append(el('i','sector-choice-cta',works.length?' · Görüntüle ↗':' ↗'));heading.append(el('strong','',label),cnt);}card.append(heading);if(works.length)card.append(el('small','sector-choice-note','Görsel ve videolarda yer alan marka ile resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmasıdır.'));
-      card.addEventListener('click',()=>{filter.value=key;const q=routeParams();q.set('sector',key);q.delete('style');fashionChoice='';history.replaceState(null,'','#/'+routeName()+'?'+q);render()});
+      card.addEventListener('click',()=>{filter.value=key;const q=routeParams();q.set('sector',key);q.delete('style');fashionChoice='';try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});
       categoryGallery.append(card)
     });
     grid.append(categoryGallery);return
@@ -2444,7 +2446,7 @@ function render(){
     if(routeParams().get('project')===w.id&&!dialog.open)openGallery(card)
   });
 }
-filter.addEventListener('change',()=>{const q=routeParams();q.set('sector',filter.value);q.delete('style');fashionChoice='';automotiveChoice='';history.replaceState(null,'','#/'+routeName()+'?'+q);render()});render();}
+filter.addEventListener('change',()=>{const q=routeParams();q.set('sector',filter.value);q.delete('style');fashionChoice='';automotiveChoice='';try{history.replaceState(Object.assign({},history.state,{bdScroll:scrollY}),'')}catch(e){}history.pushState(null,'','#/'+routeName()+'?'+q);render()});render();}
 function initContact(){
 const form=document.getElementById('contact-form');if(!form)return;
 const qs=new URLSearchParams(location.hash.split('?')[1]||'');
