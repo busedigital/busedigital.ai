@@ -37,7 +37,7 @@ def build(SITE, E, page, projects):
             th = thumb(src, wid)
             pj = PROJ.get(wid)
             href = pj['path'] if pj else f'/portfoy.html#/calismalarim?tab=ai&amp;sector={w.get("category")}&amp;project={wid}'
-            note = ('Videoda' if vid else 'Görselde') + ' yer alan marka ile resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmasıdır.'
+            note = 'Bu çalışmada gerçek bir marka yer almaz. Yapay zekâ portföy çalışmasıdır.' if w.get('noBrand') else ('Videoda' if vid else 'Görselde') + ' yer alan marka ile resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmasıdır.'
             kind = 'reklam videosu' if vid else 'ürün görseli'
             play = '<span class="bd-proj-play" aria-hidden="true">▶</span>' if vid else ''
             meta = ('Video' if vid else 'Görsel') + (' · Proje sayfası' if pj else '')
@@ -83,5 +83,5 @@ def build(SITE, E, page, projects):
         css = '<style>.bd-sek-note{display:block;padding:0 16px;font-size:11px;line-height:1.45;color:#7A6E86}</style>'
         open(f'sektorler/{sk["slug"]}.html', 'w').write(page(sk['seo_title'], sk['seo_desc'], url, SITE + '/assets/og-busedigital.jpg', ld, main, css))
         print(f'sektorler/{sk["slug"]}.html', len(cards), 'örnek')
-    open('assets/sektorler-map.js', 'w').write('window.BD_SECTOR_PAGES=' + json.dumps({sk['portfoy']: f'/sektorler/{sk["slug"]}.html' for sk in SEK}) + ';\n')
+    open('assets/sektorler-map.js', 'w').write('window.BD_SECTOR_PAGES=' + json.dumps({**{sk['portfoy']: f'/sektorler/{sk["slug"]}.html' for sk in SEK}, 'hotel': '/oteller.html'}) + ';\n')
     return [(sk['ad'], f'/sektorler/{sk["slug"]}.html') for sk in SEK]

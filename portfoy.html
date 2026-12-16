@@ -3327,7 +3327,7 @@ var sub=wb.querySelector('.portfolio-subcategories .subcategory-btn[aria-pressed
 var sig=title+'|'+cards.length;if(!head){head=mk('div','bd-sector-head');wb.prepend(head)}
 if(head.dataset.sig!==sig){head.dataset.sig=sig;head.innerHTML='';var b=mk('a','bd-sector-back','← Tüm sektörler');b.href='#/calismalarim?tab=ai';var h=mk('h2',null,title);var c=mk('p','bd-sector-count',cards.length+' çalışma');var nt=mk('p','bd-sector-note','Görsel ve videolarda yer alan markalarla resmî reklam veya iş birliği anlaşmam yoktur. Yapay zekâ portföy çalışmalarıdır.');head.append(b,h,c,nt)}
 else if(wb.firstElementChild!==head)wb.prepend(head);
-ctaBox(cta,'<strong>'+(label?label+' sektöründe':'Bu sektörde')+' bir işiniz mi var?</strong> Markanıza özel fikir ve teklif için yazın.')}
+ctaBox(cta,'<strong>'+(label?label+' sektöründe':'Bu sektörde')+' bir işiniz mi var?</strong> Markanıza özel fikir ve teklif için yazın.');var sp=(window.BD_SECTOR_PAGES||{})[sec];var bx=cta&&cta.querySelector('.bd-wa-row');if(sp&&bx&&!bx.querySelector('.sp')){var l=mk('a','form sp',(label||'Sektör')+' hizmet sayfası →');l.href=sp;bx.append(l)}}
 if(inAnim&&sel){var opts=[].slice.call(sel.options).filter(function(o){return o.value});var csig=opts.map(function(o){return o.value}).join(',')+'|'+sel.value+'|'+cards.length;
 if(!chips){chips=mk('nav','bd-anim-chips');chips.setAttribute('aria-label','Animasyon türleri')}
 if(grid.previousElementSibling!==chips)grid.before(chips);
