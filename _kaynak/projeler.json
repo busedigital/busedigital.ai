@@ -2,6 +2,34 @@
   "_aciklama": "Video proje sayfalarının verisi. Yeni video eklemek için bu listeye bir kayıt ekleyip 'python3 _kaynak/build_projeler.py' çalıştırın. 'work_id' portföydeki (index.html PORTFOLIO) çalışma kimliğidir; portföydeki 'Detay' düğmesi bu sayfaya bağlanır. 'tur': konsept | kisisel-ornek | gercek-isbirligi. Gerçek olmayan müşteri, sonuç veya performans verisi yazmayın.",
   "projeler": [
     {
+      "slug": "bordo-deri-kemer-yapay-zeka-reklam-videosu",
+      "work_id": "bordo-deri-kemer",
+      "baslik": "Bordo Deri Kemer | Altın Tokalı",
+      "seo_title": "Deri Kemer Yapay Zekâ Reklam Videosu (Konsept) | Buse Digital AI Creative Studio",
+      "seo_desc": "Bordo deri kemer için 15 saniyelik dikey yapay zekâ reklam videosu. Gerçek hayvan, model ve set kullanılmadan üretilen aksesuar reklamı.",
+      "video": "assets/media/moda/canta-aksesuar/bordo-deri-kemer.mp4",
+      "poster": "assets/posters/bordo-deri-kemer-kapak.jpg",
+      "sektor": "Moda · Çanta & Aksesuar",
+      "hizmet": [
+        "AI Reklam Filmi & Video",
+        "/ai-reklam.html"
+      ],
+      "teklif_hizmet": "AI Reklam Filmi & Video",
+      "tur": "konsept",
+      "marka_notu": false,
+      "ozet": "Bordo deri bir kemer için hazırlanan 15 saniyelik dikey yapay zekâ reklam videosu. Kemer önce bir mankenin belinde, sonra yakın çekimde deri dokusu ve dikişleriyle, en sonda beyaz bir yılanla birlikte kadife zemin üzerinde gösteriliyor. Gerçek hayvan, model, kamera veya set kullanılmadı; tamamı yapay zekâ ile üretildi.",
+      "konsept": [
+        "Video üç bölümden oluşuyor: kemerin siyah elbiseli bir mankenin üzerinde nasıl durduğu, deri dokusu ve altın tokanın yakın çekimi, ve kemerin beyaz bir yılanla birlikte bordo kadife üzerinde sergilendiği final karesi.",
+        "Beyaz yılan, kemerin bordo rengini ve altın tokasını öne çıkaran bir zıtlık olarak kullanıldı. Yılan dahil tüm sahneler yapay zekâ ile üretildi; çekimde gerçek bir hayvan yer almadı. Videodaki ürün ve marka hayal ürünüdür."
+      ],
+      "one_cikanlar": [
+        "Ürün hem mankende hem tek başına",
+        "Deri dokusu ve dikiş detayları yakın planda",
+        "Gerçek hayvan kullanılmadan üretim",
+        "Dikey 9:16 Reels / Story formatı"
+      ]
+    },
+    {
       "slug": "derimod-canta-kis-koleksiyonu-yapay-zeka-reklam-videosu",
       "work_id": "derimod-canta-kis",
       "baslik": "Derimod Çanta | Kış Koleksiyonu",
