@@ -256,3 +256,22 @@ html body .contact-intro .contact-brand-mark{display:none!important}
 html body .contact-intro .contact-heading-row{display:block!important;gap:0!important}
 html body .contact-intro.bc-hero h1,html body[data-page] .contact-intro h1{font-size:clamp(26px,3.4vw,42px)!important;line-height:1.15!important}
 @media(max-width:700px){html body .contact-intro.bc-hero h1,html body[data-page] .contact-intro h1{font-size:26px!important}}
+
+/* İletişim sayfası düzeni (2026-12-18b) */
+html body .contact-intro.bc-hero{padding:28px 0 26px!important}
+html body .contact-intro .bd-contact-lead{margin:12px 0 0;max-width:560px;font-size:16px;line-height:1.55;color:#55565C}
+html body .contact-intro .bd-contact-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}
+html body .contact-intro .bd-contact-chips li{margin:0;padding:7px 12px;border-radius:999px;background:#FFFFFF;border:1px solid #D9CDE6;color:#675879;font-size:13px;font-weight:600;line-height:1.2}
+html body .bc-layout{grid-template-areas:"form form" "info form" "terms form" "next form"}
+@media(min-width:901px){html body .bc-layout{grid-template-areas:"info form" "terms form" "next form"!important}}
+@media(max-width:900px){html body .bc-layout{grid-template-areas:"form" "info" "terms" "next"!important;padding-top:22px!important}}
+html body .bc-card h2{font-size:22px!important;line-height:1.25!important;color:#352B43!important}
+@media(min-width:901px){html body .bc-card h2{font-size:24px!important}}
+html body .bc-card .bc-time{color:#55565C!important;font-size:14px!important;line-height:1.5!important;margin:8px 0 10px!important}
+html body .bc-card .bd-contact-wa{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;margin:0 0 22px;border-radius:999px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;text-decoration:none!important}
+html body .bc-card .bd-contact-wa::before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Form sayfasında yüzen WhatsApp balonu alanların üstüne binmesin: telefonda gizli (formda kendi butonu var) */
+@media(max-width:768px){body:has(.contact-intro.bc-hero) .bd-wa-fab{display:none!important}}
+html body[data-page] #main .bc-card h2,html body #main .bc-card h2{font-size:22px!important;line-height:1.25!important}
+@media(min-width:901px){html body[data-page] #main .bc-card h2,html body #main .bc-card h2{font-size:24px!important}}
+html body[data-page] #main .bc-card .bc-time,html body #main .bc-card .bc-time{color:#55565C!important;font-size:14px!important}
