@@ -49,4 +49,3 @@ html body .crm-home p{color:#162338!important;font-size:17px;line-height:1.65;ma
 @media(max-width:600px){.crm-form{grid-template-columns:1fr;padding:22px 18px}.crm-needs{grid-template-columns:1fr}.crm-home-cta a{flex:1 1 100%}.crm-form button{width:100%}}
 html body.bd-home-redesign #main #home-crm .studio-media-stamp{display:none!important}
 html body[data-page="index.html"] main#main > #home-crm{order:2}
-@media(max-width:600px){body:has(#crm-form) .bd-standalone-header .bd-lang-link{display:none!important}}

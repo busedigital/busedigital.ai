@@ -275,3 +275,7 @@ html body .bc-card .bd-contact-wa::before{content:"";width:18px;height:18px;back
 html body[data-page] #main .bc-card h2,html body #main .bc-card h2{font-size:22px!important;line-height:1.25!important}
 @media(min-width:901px){html body[data-page] #main .bc-card h2,html body #main .bc-card h2{font-size:24px!important}}
 html body[data-page] #main .bc-card .bc-time,html body #main .bc-card .bc-time{color:#55565C!important;font-size:14px!important}
+
+/* Telefonda dil düğmesi logonun üstüne binmesin: açılır menünün içinde gösterilir */
+.bd-mm-lang{display:none}
+@media(max-width:850px){html body .bd-standalone-navwrap>.bd-lang-link{display:none!important}.bd-mm-lang{display:block}}
