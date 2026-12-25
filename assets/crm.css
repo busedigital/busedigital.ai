@@ -1,0 +1,52 @@
+/* CRM & Yönetim Sistemleri: hizmet sayfası ve ana sayfa tanıtımı */
+.crm-shot{margin:0 auto;max-width:400px;width:100%}
+.crm-frame{display:block;padding:14px;border-radius:30px;background:#162338;box-shadow:0 24px 50px -18px rgba(22,35,56,.45)}
+.crm-frame img{display:block;width:100%;height:auto;border-radius:18px}
+.crm-shot figcaption{margin-top:14px;text-align:center;font-size:13px;line-height:1.5;color:#675879}
+.crm-note{margin:22px 0 0;padding:20px 24px;border-left:4px solid #76618F;border-radius:0 16px 16px 0;background:#E3D8EE;color:#162338!important;font-size:16px;max-width:none}
+.crm-case{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center;background:#F2F3F1;border:1px solid #E3D8EE;border-radius:22px;padding:40px}
+.crm-case dl{margin:0;display:grid;gap:20px}
+.crm-case dt{font-weight:700;color:#76618F;font-size:14px;margin-bottom:4px}
+.crm-case dd{margin:0;color:#162338;line-height:1.65;font-size:16px}
+.crm-num{display:block;font-size:40px;line-height:1.1;font-weight:700;color:#675879}
+.crm-sectors{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.crm-sectors li{margin:0;padding:11px 18px;border-radius:999px;background:#fff;border:1px solid #E3D8EE;color:#162338;font-size:15px}
+.crm-form{background:#fff;border:1px solid #E3D8EE;border-radius:22px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;scroll-margin-top:100px}
+.crm-form .full{grid-column:1/-1}
+.crm-form label,.crm-form legend{display:block;font-weight:600;color:#162338;font-size:15px;margin-bottom:7px;padding:0}
+.crm-form label small,.crm-form legend small{font-weight:400;color:#675879}
+.crm-form fieldset{border:0;margin:0;padding:0;min-width:0}
+.crm-form input:not([type=checkbox]),.crm-form select,.crm-form textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid #B9A9CB;border-radius:12px;background:#fff;color:#162338;font:400 16px/1.5 inherit;font-family:inherit}
+.crm-form textarea{min-height:130px;resize:vertical}
+.crm-form :is(input,select,textarea):focus-visible{outline:3px solid #76618F;outline-offset:2px}
+.crm-form [aria-invalid=true]{border-color:#A3263B!important}
+.crm-err{display:block;min-height:20px;line-height:20px;color:#A3263B;font-size:13.5px;margin-top:4px}
+.crm-needs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.crm-form .crm-needs label,.crm-form .crm-kvkk{display:flex;gap:11px;align-items:flex-start;margin:0;font-weight:400;line-height:1.45}
+.crm-form .crm-needs label{padding:13px 14px;border:1px solid #E3D8EE;border-radius:12px;background:#F2F3F1;cursor:pointer}
+.crm-form .crm-needs label:has(:checked){border-color:#76618F;background:#E3D8EE}
+.crm-form input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#76618F}
+.crm-form a{color:#675879}
+.crm-form button{border:0;cursor:pointer;font-family:inherit;min-height:54px}
+.crm-form button:disabled{opacity:.6;cursor:wait}
+.crm-form div:has(>#c-link){margin-bottom:18px}
+.crm-hp{position:absolute;left:-9999px}
+.crm-status{margin:12px 0 0;font-size:15px;color:#162338}
+.crm-status:empty{display:none}
+.crm-ok{background:#E3D8EE;border-radius:22px;padding:40px;text-align:center}
+/* Ana sayfa */
+.crm-home-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,84px);align-items:center}
+html body.bd-conversion-layout #main .crm-home{background:#E3D8EE!important}
+html body .crm-home h2{color:#162338!important;margin:0 0 18px!important;text-align:left!important;font-size:clamp(28px,3.4vw,44px)!important;line-height:1.18!important}
+html body .crm-home h2 span{display:block;color:#675879!important}
+html body .crm-home p{color:#162338!important;font-size:17px;line-height:1.65;max-width:58ch;margin:0 0 26px}
+.crm-home .crm-shot{max-width:350px}
+.crm-home-cta{display:flex;flex-wrap:wrap;gap:12px}
+.crm-home-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:#76618F;color:#fff!important;font-weight:700;font-size:15px;text-decoration:none}
+.crm-home-cta a.ghost{background:#fff;color:#675879!important;border:1.5px solid #76618F}
+.crm-home-cta a:hover{background:#675879}.crm-home-cta a.ghost:hover{background:#F2F3F1}
+@media(max-width:860px){.crm-home-in,.crm-case{grid-template-columns:1fr}.crm-case{padding:26px 20px;gap:32px}}
+@media(max-width:600px){.crm-form{grid-template-columns:1fr;padding:22px 18px}.crm-needs{grid-template-columns:1fr}.crm-home-cta a{flex:1 1 100%}.crm-form button{width:100%}}
+html body.bd-home-redesign #main #home-crm .studio-media-stamp{display:none!important}
+html body[data-page="index.html"] main#main > #home-crm{order:2}
+@media(max-width:600px){body:has(#crm-form) .bd-standalone-header .bd-lang-link{display:none!important}}
